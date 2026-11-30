@@ -1,5 +1,5 @@
 {
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "total": 1,
   "targetCount": 0,
   "sources": {
@@ -36,25 +36,76 @@
       "icon": "🚀",
       "color": "#e8360e",
       "count": 50,
-      "targetCount": 26,
+      "targetCount": 25,
       "items": []
     }
   },
   "todayDeadline": [
     {
-      "id": "kstartup_179877",
+      "id": "mss_1071948",
+      "source": "mss",
+      "title": "창업도시 조성 프로젝트 창업도시 모집 공고",
+      "url": "https://www.mss.go.kr/site/smba/ex/bbs/View.do?cbIdx=310&bcIdx=1071948",
+      "date": "2026-11-30",
+      "org": "창업생태계과",
+      "region": "전국",
+      "category": "사업화",
+      "isTarget": true,
+      "detail": {
+        "period": "2026-10-23 ~ 2026-11-30",
+        "eligibility": "",
+        "content": "수도권과 비수도권 간 창업생태계 격차를 완화하고, 지역 창업생태계를 활성화하기 위한 창업도시 조성 프로젝트를 추진하고자, 창업도시 조성을 희망하는 광역지방자치단체(시&middot;도)를 모집공고 합니다.<br />\n<br />\n&nbsp;ㅇ 신청대상 : 광역지방자치단체 10곳*<br />\n&nbsp; &nbsp; &nbsp;* 전남광주통합특별시는 기존 광주광역시(북&middot;동&middot;서&middot;남&middot;광산구) 및 나주시를 제외한 지역을 창업도시(대표도시 등)로 조성하는 경우에 한해 신청 가능<br />\n&n",
+        "amount": ""
+      }
+    },
+    {
+      "id": "kstartup_179869",
       "source": "kstartup",
-      "title": "2026년 한국외대 창업보육센터 입주기업 모집 공고",
-      "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179877",
-      "date": "2026-11-29",
-      "org": "한국외국어대학교 연구산학협력단",
+      "title": "[창업] 창업가를 위한 온라인 마케팅&브랜딩 정복하기",
+      "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179869",
+      "date": "2026-11-30",
+      "org": "마포청년창업취업지원센터 나루",
+      "region": "전국",
+      "category": "판로/마케팅",
+      "isTarget": true,
+      "detail": {
+        "period": "2026.11.23(월) 10:00 ~ 2026.11.30(월) 14:00 까지",
+        "eligibility": "",
+        "content": "",
+        "amount": ""
+      }
+    },
+    {
+      "id": "kstartup_179867",
+      "source": "kstartup",
+      "title": "[ 모 집 ] GVC AI LLM API 개발 크레딧 지원 프로그램 – AI 스타트업 및 예비창업자 모집",
+      "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179867",
+      "date": "2026-11-30",
+      "org": "글로벌벤처센터",
+      "region": "전국",
+      "category": "사업화",
+      "isTarget": true,
+      "detail": {
+        "period": "2026.11.23(월) 15:10 ~ 2026.11.30(월) 23:59 까지",
+        "eligibility": "",
+        "content": "AI LLM API 개발 크레딧 지원 및 AI 모델 및 개발 인프라 지원 ① AI LLM API 개발 크레딧 지원AI 기반 제품 및 서비스 개발에 필요한 LLM API 사용 크레딧을 심사 결과에 따라 차등 지원합니다.AI Starter: $20 ~AI Builder: $100 ~AI Growth: $200 ~※ 지원 금액은 개발계획, 예상 사용량 및 심사 결과에 따라 결정됩니다.② 다양한 AI 모델 및 개발 인프라 지원자체 GPU 기반 오픈소스 LLM API 제공Alibaba Qwen 등 AI 모델 활용 지원OpenAI GPT 계열",
+        "amount": ""
+      }
+    },
+    {
+      "id": "kstartup_179859",
+      "source": "kstartup",
+      "title": "[KT&G 상상플래닛] 스타트업 입주사 '피벗 및 시장/고객 설정' 인사이트 토크 @성수동",
+      "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179859",
+      "date": "2026-11-30",
+      "org": "KT&G 상상플래닛 운영",
       "region": "전국",
       "category": "시설제공",
       "isTarget": true,
       "detail": {
-        "period": "2026.11.24(화) 17:00 ~ 2026.11.29(일) 23:59 까지",
+        "period": "2026.11.20(금) 00:00 ~ 2026.11.30(월) 15:00 까지",
         "eligibility": "",
-        "content": "지원내용 1) 교직원식당2) 주차지원3) 사업활동 지원금4) 근로장학생 배정",
+        "content": "지원 내용 - 서울숲을 보며 회고 도구로 경험·감정을 정리하는 '밑미 리추얼 숲' 이용권을 제공합니다. (1인 1매)- 더 즐거운 네트워킹을 위해 다과가 제공 됩니다.- 주차 지원이 어려워 대중교통 이용을 권장 드립니다.",
         "amount": ""
       }
     }
