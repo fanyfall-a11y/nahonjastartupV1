@@ -1,7 +1,7 @@
 {
-  "date": "2026-11-30",
-  "total": 1,
-  "targetCount": 0,
+  "date": "2026-12-01",
+  "total": 14,
+  "targetCount": 10,
   "sources": {
     "mss": {
       "id": "mss",
@@ -9,7 +9,7 @@
       "icon": "🏛️",
       "color": "#1a4fa0",
       "count": 100,
-      "targetCount": 21,
+      "targetCount": 20,
       "items": [
         {
           "id": "mss_1071324",
@@ -36,76 +36,264 @@
       "icon": "🚀",
       "color": "#e8360e",
       "count": 50,
-      "targetCount": 25,
-      "items": []
+      "targetCount": 30,
+      "items": [
+        {
+          "id": "kstartup_179923",
+          "source": "kstartup",
+          "title": "2027. 마을·청년 공유 플랫폼 어썸332st 카페 창업팀 모집 ",
+          "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179923",
+          "date": "2026-12-11",
+          "org": "중원유스센터",
+          "region": "전국",
+          "category": "사업화",
+          "isTarget": true,
+          "detail": {
+            "period": "2026.12.01(화) 09:00 ~ 2026.12.11(금) 18:00 까지",
+            "eligibility": "",
+            "content": "카페 공간 무상 임대 및 판매수익 100%제공 1. 중원유스센터 1층 어썸카페 무상 임대(관리비 면제)2. 판매 수익은 100% 창업팀에게 귀속 컨설팅 지원 카페 운영, 마켓팅 등 관련 멘토링 지원 사업화 자금 지원 사업화 자금 금300만원 지급",
+            "amount": ""
+          }
+        },
+        {
+          "id": "kstartup_179921",
+          "source": "kstartup",
+          "title": "2026년「스마트제조창업 팩토리관」입주기업 추가 모집 공고",
+          "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179921",
+          "date": "2026-12-31",
+          "org": "충북테크노파크",
+          "region": "충북",
+          "category": "시설제공",
+          "isTarget": true,
+          "detail": {
+            "period": "2026.12.01(화) 00:00 ~ 2026.12.31(목) 23:59 까지",
+            "eligibility": "",
+            "content": "입주기업 편의 및 지원사업 입주기업 지원사업을 통한 기업역량강화탕비실 등 편의시설",
+            "amount": ""
+          }
+        },
+        {
+          "id": "kstartup_179920",
+          "source": "kstartup",
+          "title": "2027년 창업혁신공간 남서부권(안양) 신규 입주기업 모집",
+          "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179920",
+          "date": "2027-01-03",
+          "org": "경기도경제과학진흥원",
+          "region": "경기",
+          "category": "시설제공",
+          "isTarget": true,
+          "detail": {
+            "period": "2026.12.01(화) 00:00 ~ 2027.01.03(일) 23:50 까지",
+            "eligibility": "",
+            "content": "2027년 창업혁신공간 남서부권(안양) 신규 입주기업 모집 공고 무상 또는 저렴한 월 관리비로 창업공간 제공기업 간 간담회 등을 통한 네트워킹 진행분야별(사업화,특허,세무 등) 전문가 상담회 진행지원사업 관련 정보 제공 등",
+            "amount": ""
+          }
+        },
+        {
+          "id": "kstartup_179919",
+          "source": "kstartup",
+          "title": "2026년 한국외대 창업보육센터 입주기업 모집 공고",
+          "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179919",
+          "date": "2026-12-06",
+          "org": "한국외국어대학교 연구산학협력단",
+          "region": "전국",
+          "category": "시설제공",
+          "isTarget": true,
+          "detail": {
+            "period": "2026.11.30(월) 12:00 ~ 2026.12.06(일) 23:59 까지",
+            "eligibility": "",
+            "content": "지원내용 1) 교직원식당2) 주차지원3) 사업활동 지원금4) 근로장학생 배정, 교내시설 이용 등",
+            "amount": ""
+          }
+        },
+        {
+          "id": "kstartup_179918",
+          "source": "kstartup",
+          "title": "[부산대학교병원] 「2026년 의료·헬스케어 스타트업 인큐베이터 사업 」기술닥터 프로그램 모집 공고(재공고)",
+          "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179918",
+          "date": "2026-12-11",
+          "org": "부산대학교병원",
+          "region": "부산",
+          "category": "사업화",
+          "isTarget": true,
+          "detail": {
+            "period": "2026.11.30(월) 09:00 ~ 2026.12.11(금) 17:00 까지",
+            "eligibility": "",
+            "content": "기업의 기술적 애로사항 해소를 위한 관련 분야 컨설팅(자문) 비용 지원 - 기업당 최대 1,500천원 ※ 부가가치세 및 지원한도 초과분은 참여기업 부담- 기업당 1건(1개 컨설팅 과제)만 신청 가능",
+            "amount": ""
+          }
+        },
+        {
+          "id": "kstartup_179917",
+          "source": "kstartup",
+          "title": "26년 12월 스타트업 언론 홍보 지원사업 참가사 모집 공고(1차)",
+          "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179917",
+          "date": "2026-12-15",
+          "org": "스타트업 데일리",
+          "region": "전국",
+          "category": "판로/마케팅",
+          "isTarget": true,
+          "detail": {
+            "period": "2026.12.01(화) 09:00 ~ 2026.12.15(화) 23:59 까지",
+            "eligibility": "",
+            "content": "언론 홍보 지원 1. 스타트업데일리 내 보도자료 게시*별도 비용 청구 없음2. 내부 검토 절차에 따라 배포가 되지 않을 수 있음",
+            "amount": ""
+          }
+        },
+        {
+          "id": "kstartup_179916",
+          "source": "kstartup",
+          "title": "2027년 DDM 청년창업센터 유니콘 신규 입주기업 모집",
+          "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179916",
+          "date": "2026-12-11",
+          "org": "DDM 청년창업센터 유니콘",
+          "region": "전국",
+          "category": "시설제공",
+          "isTarget": true,
+          "detail": {
+            "period": "2026.11.30(월) 00:00 ~ 2026.12.11(금) 18:00 까지",
+            "eligibility": "",
+            "content": "지원내용 기업별 사업화지원금 외 아카데미, 멘토링, 대기업을 연계한 Open Innovation, 글로벌 진출 프로그램 등을 지원",
+            "amount": ""
+          }
+        },
+        {
+          "id": "kstartup_179915",
+          "source": "kstartup",
+          "title": "대구콘텐츠기업지원센터 2026년 4차 입주기업 모집",
+          "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179915",
+          "date": "2026-12-09",
+          "org": "(재)대구디지털혁신진흥원",
+          "region": "대구",
+          "category": "시설제공",
+          "isTarget": false,
+          "detail": {
+            "period": "2026.11.27(금) 00:00 ~ 2026.12.09(수) 10:00 까지",
+            "eligibility": "",
+            "content": "입주 지원, 인프라 지원, 관리 지원, 지원 프로그램 등 1. 입주 지원- 연중, 24시간 이용 가능한 독립 사무공간- 사무용 가구(책상, 의자 등), 냉난방설비2. 인프라 지원- 회의실: 층별(2~4층) 회의공간 운영 및 무상대관- 플렉시블스테이지: 콘텐츠관련 행사 시 지원되는 다목적홀 무상대관- 편의시설: 카페테리아(전자레인지, 냉장고, 정수기 등), 다용도실, 휴게실 등- 컬러복합기 무상이용3. 관리 지원: 경비, 미화 등 시설 안전관리4. 지원 프로그램- 지원사업: 사업화 및 기업 성장 관련 지원- 네트워킹: 입주기업 오픈톡",
+            "amount": ""
+          }
+        },
+        {
+          "id": "kstartup_179913",
+          "source": "kstartup",
+          "title": "2026년 여성창업 멘토링 및 컨설팅 참여자 모집공고",
+          "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179913",
+          "date": "2026-12-10",
+          "org": "달구벌여성인력개발센터",
+          "region": "전국",
+          "category": "컨설팅/멘토링",
+          "isTarget": true,
+          "detail": {
+            "period": "2026.11.27(금) 09:00 ~ 2026.12.10(목) 18:00 까지",
+            "eligibility": "",
+            "content": "",
+            "amount": ""
+          }
+        },
+        {
+          "id": "kstartup_179912",
+          "source": "kstartup",
+          "title": "창업 초보를 위한 창업 A-Z 교육",
+          "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179912",
+          "date": "2026-12-23",
+          "org": "하우그로우 원격평생교육원",
+          "region": "전국",
+          "category": "창업교육",
+          "isTarget": true,
+          "detail": {
+            "period": "2026.11.27(금) 15:30 ~ 2026.12.23(수) 23:59 까지",
+            "eligibility": "",
+            "content": "",
+            "amount": ""
+          }
+        },
+        {
+          "id": "kstartup_179911",
+          "source": "kstartup",
+          "title": "2026년 초기창업패키지 헥토파이낸셜 오픈이노베이션 밋업 참가기업 모집공고",
+          "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179911",
+          "date": "2026-12-14",
+          "org": "씨엔티테크(주)",
+          "region": "전국",
+          "category": "사업화",
+          "isTarget": true,
+          "detail": {
+            "period": "2026.11.30(월) 00:00 ~ 2026.12.14(월) 18:00 까지",
+            "eligibility": "",
+            "content": "지원내용 사전준비- 참여기업 오픈이노베이션 현장 밋업 준비- 협업 제안서 검토 및 보완 진행현장밋업- 참여기업-참여기관(헥토파이낸셜) 1:1 협업 상담 심층 인터뷰- 참여기업 현황 및 최종 협업 가능성 진단, 협업 방향성 도출- 기업별 최종 협업 가능성 검토",
+            "amount": ""
+          }
+        },
+        {
+          "id": "kstartup_179902",
+          "source": "kstartup",
+          "title": "앤틀러코리아 인셉션 프로그램 9기 모집",
+          "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179902",
+          "date": "2027-03-01",
+          "org": "앤틀러코리아 주식회사 ",
+          "region": "전국",
+          "category": "사업화",
+          "isTarget": false,
+          "detail": {
+            "period": "2026.11.27(금) 00:00 ~ 2027.03.01(월) 00:00 까지",
+            "eligibility": "",
+            "content": "프로그램 마지막주에 진행되는 IC 통과시 미화 40만불, 딥테크의 경우 60만불 투자",
+            "amount": ""
+          }
+        },
+        {
+          "id": "kstartup_179891",
+          "source": "kstartup",
+          "title": "dcamp global Gateway x GENDA Capital",
+          "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179891",
+          "date": "2026-12-14",
+          "org": "재단법인 은행권청년창업재단",
+          "region": "전국",
+          "category": "사업화",
+          "isTarget": false,
+          "detail": {
+            "period": "2026.11.23(월) 00:00 ~ 2026.12.14(월) 23:59 까지",
+            "eligibility": "",
+            "content": "GENDA Capital 투자 상담 및 일본 진출 지원 1. GENDA Capital 투자 상담- 1차 선발 기업 대상 온라인 투자 미팅- 2차 선발 기업 대상 대면 투자 미팅- 후속 투자 검토 및 논의 기회 제공2. GENDA 그룹과의 사업 협력 기회- 협업 가능 시 그룹의 오프라인 시설 및 매장 네트워크, 고객 접점, IP 및 콘텐츠 유통 기반을 활용한 사업 협력 검토- 일본 시장 진출 기회 모색3. 디캠프 글로벌 진출 지원- 일본 투자 유치를 위한 피칭 구성 및 발표 역량 강화 지원- 디캠프 글로벌 네트워크 소개※ 프로그램 선",
+            "amount": ""
+          }
+        }
+      ]
     }
   },
   "todayDeadline": [
     {
-      "id": "mss_1071948",
-      "source": "mss",
-      "title": "창업도시 조성 프로젝트 창업도시 모집 공고",
-      "url": "https://www.mss.go.kr/site/smba/ex/bbs/View.do?cbIdx=310&bcIdx=1071948",
-      "date": "2026-11-30",
-      "org": "창업생태계과",
+      "id": "kstartup_179899",
+      "source": "kstartup",
+      "title": "[한양대학교]  AI 창업 인사이트 특강 참가자 모집(12/2(수) 18:00)",
+      "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179899",
+      "date": "2026-12-01",
+      "org": "한양대학교 창업지원단",
       "region": "전국",
       "category": "사업화",
       "isTarget": true,
       "detail": {
-        "period": "2026-10-23 ~ 2026-11-30",
-        "eligibility": "",
-        "content": "수도권과 비수도권 간 창업생태계 격차를 완화하고, 지역 창업생태계를 활성화하기 위한 창업도시 조성 프로젝트를 추진하고자, 창업도시 조성을 희망하는 광역지방자치단체(시&middot;도)를 모집공고 합니다.<br />\n<br />\n&nbsp;ㅇ 신청대상 : 광역지방자치단체 10곳*<br />\n&nbsp; &nbsp; &nbsp;* 전남광주통합특별시는 기존 광주광역시(북&middot;동&middot;서&middot;남&middot;광산구) 및 나주시를 제외한 지역을 창업도시(대표도시 등)로 조성하는 경우에 한해 신청 가능<br />\n&n",
-        "amount": ""
-      }
-    },
-    {
-      "id": "kstartup_179869",
-      "source": "kstartup",
-      "title": "[창업] 창업가를 위한 온라인 마케팅&브랜딩 정복하기",
-      "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179869",
-      "date": "2026-11-30",
-      "org": "마포청년창업취업지원센터 나루",
-      "region": "전국",
-      "category": "판로/마케팅",
-      "isTarget": true,
-      "detail": {
-        "period": "2026.11.23(월) 10:00 ~ 2026.11.30(월) 14:00 까지",
+        "period": "2026.11.26(목) 14:00 ~ 2026.12.01(화) 23:59 까지",
         "eligibility": "",
         "content": "",
         "amount": ""
       }
     },
     {
-      "id": "kstartup_179867",
+      "id": "kstartup_179856",
       "source": "kstartup",
-      "title": "[ 모 집 ] GVC AI LLM API 개발 크레딧 지원 프로그램 – AI 스타트업 및 예비창업자 모집",
-      "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179867",
-      "date": "2026-11-30",
-      "org": "글로벌벤처센터",
-      "region": "전국",
-      "category": "사업화",
-      "isTarget": true,
-      "detail": {
-        "period": "2026.11.23(월) 15:10 ~ 2026.11.30(월) 23:59 까지",
-        "eligibility": "",
-        "content": "AI LLM API 개발 크레딧 지원 및 AI 모델 및 개발 인프라 지원 ① AI LLM API 개발 크레딧 지원AI 기반 제품 및 서비스 개발에 필요한 LLM API 사용 크레딧을 심사 결과에 따라 차등 지원합니다.AI Starter: $20 ~AI Builder: $100 ~AI Growth: $200 ~※ 지원 금액은 개발계획, 예상 사용량 및 심사 결과에 따라 결정됩니다.② 다양한 AI 모델 및 개발 인프라 지원자체 GPU 기반 오픈소스 LLM API 제공Alibaba Qwen 등 AI 모델 활용 지원OpenAI GPT 계열",
-        "amount": ""
-      }
-    },
-    {
-      "id": "kstartup_179859",
-      "source": "kstartup",
-      "title": "[KT&G 상상플래닛] 스타트업 입주사 '피벗 및 시장/고객 설정' 인사이트 토크 @성수동",
-      "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179859",
-      "date": "2026-11-30",
-      "org": "KT&G 상상플래닛 운영",
-      "region": "전국",
+      "title": "서부 경기문화창조허브 공간입주 18기 입주기업 모집",
+      "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179856",
+      "date": "2026-12-01",
+      "org": "경기콘텐츠진흥원",
+      "region": "경기",
       "category": "시설제공",
-      "isTarget": true,
+      "isTarget": false,
       "detail": {
-        "period": "2026.11.20(금) 00:00 ~ 2026.11.30(월) 15:00 까지",
+        "period": "2026.11.04(수) 16:00 ~ 2026.12.01(화) 14:00 까지",
         "eligibility": "",
-        "content": "지원 내용 - 서울숲을 보며 회고 도구로 경험·감정을 정리하는 '밑미 리추얼 숲' 이용권을 제공합니다. (1인 1매)- 더 즐거운 네트워킹을 위해 다과가 제공 됩니다.- 주차 지원이 어려워 대중교통 이용을 권장 드립니다.",
+        "content": "지원내용 ㅇ 사무공간 지원- 개방형 지정석 사무공간 24시간 개방- 부대시설 이용(회의실, 탕비실, 휘트니스센터, 정보자료실 등) 지원- 사물함, 우편함 제공ㅇ 프로그램 지원- 콘텐츠 IP 및 기업 역량 강화 프로그램 운영- 입주기업 대상 간담회(네트워킹데이) 운영- 기타 진흥원 사업 연계 지원",
         "amount": ""
       }
     }
