@@ -1,0 +1,165 @@
+{
+  "date": "2026-12-03",
+  "total": 4,
+  "targetCount": 2,
+  "sources": {
+    "mss": {
+      "id": "mss",
+      "name": "중소벤처기업부",
+      "icon": "🏛️",
+      "color": "#1a4fa0",
+      "count": 100,
+      "targetCount": 21,
+      "items": [
+        {
+          "id": "mss_1072991",
+          "source": "mss",
+          "title": "2027년 창업중심대학 신규 주관기관 모집공고",
+          "url": "https://www.mss.go.kr/site/smba/ex/bbs/View.do?cbIdx=310&bcIdx=1072991",
+          "date": "",
+          "org": "청년정책과",
+          "region": "전국",
+          "category": "사업화",
+          "isTarget": true,
+          "detail": {
+            "period": "",
+            "eligibility": "",
+            "content": "<br />\n대학&middot;청년&middot;지역 창업 활성화를 위해 우수한 창업지원 역량을 보유한 창업중심대학 신규 주관기관을 모집하오니<br />\n보다 자세한 사항은 붙임의 공고문을 확인해주시기 바랍니다.<br />\n&nbsp;\n<div data-hjsonver=\"1.0\" data-jsonlen=\"7190\" id=\"hwpEditorBoardContent\">□ 신청기간<br />\n&nbsp;<br />\n◦ (공고기간) 2026년 12월 2일(수) ~ 23일(수)<br />\n&nbsp;<br />\n◦ (신청&middot;접수기간",
+            "amount": ""
+          }
+        },
+        {
+          "id": "mss_1071324",
+          "source": "mss",
+          "title": "2026년 제4차 중소벤처기업부 혁신제품 지정기간 연장(1차) 공고",
+          "url": "https://www.mss.go.kr/site/smba/ex/bbs/View.do?cbIdx=310&bcIdx=1071324",
+          "date": "2026-10-28",
+          "org": "기술개발과",
+          "region": "전국",
+          "category": "사업화",
+          "isTarget": false,
+          "detail": {
+            "period": "2026-09-21 ~ 2026-10-28",
+            "eligibility": "",
+            "content": "중소벤처기업부 공고 제2026-566호<br />\n&nbsp;<br />\n2026년도 제4차 중소벤처기업부 혁신제품 지정기간 연장(1차) 공고<br />\n&nbsp;<br />\n「2026년도 제4차 중소벤처기업부 혁신제품 지정기간 연장(1차)」을 위해 아래와 같이 공고하오니, 1차연장 자격요건에 해당하는 중소기업은 안내에 따라 신청하여 주시기 바랍니다.<br />\n<br />\n&nbsp;○ (대상) 중소벤처기업부 지정 혁신제품 보유기업으로서, <u>기본 지정기간</u><u>(3</u><u>년</u><u>)</u><u>의 만료가 도래",
+            "amount": ""
+          }
+        }
+      ]
+    },
+    "kstartup": {
+      "id": "kstartup",
+      "name": "K-Startup",
+      "icon": "🚀",
+      "color": "#e8360e",
+      "count": 50,
+      "targetCount": 29,
+      "items": [
+        {
+          "id": "kstartup_179932",
+          "source": "kstartup",
+          "title": "고려대기술지주(주) 판교인큐베이팅센터 입주기업 모집공고",
+          "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179932",
+          "date": "2026-12-11",
+          "org": "고려대학교기술지주 주식회사  ",
+          "region": "전국",
+          "category": "시설제공",
+          "isTarget": false,
+          "detail": {
+            "period": "2026.12.01(화) 00:00 ~ 2026.12.11(금) 18:00 까지",
+            "eligibility": "",
+            "content": "입주기업 지원내용 - 전용사무공간 제공- 입주기업 대상 맞춤형 사업화 지원 프로그램 제공- (해당시) 고려대학교기술지주 투자검토 및 투자자 네트워크 연결 등",
+            "amount": ""
+          }
+        },
+        {
+          "id": "kstartup_179924",
+          "source": "kstartup",
+          "title": "[행사] 취·창업 통합 네트워킹 행사 「2026 나루 Chat」",
+          "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179924",
+          "date": "2026-12-08",
+          "org": "마포청년창업취업지원센터 나루",
+          "region": "전국",
+          "category": "사업화",
+          "isTarget": true,
+          "detail": {
+            "period": "2026.11.30(월) 10:00 ~ 2026.12.08(화) 14:00 까지",
+            "eligibility": "",
+            "content": "행사 내용 ★ 특강1 13:00 ~ 14:00 | [2027 창업 인사이트] 판을 바꾸는 2027 창업 트렌드 전망 - 다가오는 2027년 주목해야 할 핵심 창업 키워드와 시장 기회 분석 [한국여성 스타트업 협회 임은정 회장]★ 특강2 14:00 ~ 15:00 | [2027 취업 인사이트] 합격의 기준이 바뀐다! 2027 취업 트렌드- AX 시대 채용 환경 변화에 대응하는 실전형 취업 전략 및 직무 경쟁력 강화 [사람인 현직자]★ 밀착멘토링 15:00 ~ 17:00 | [취·창업 커넥트] 분야별 현직자·전문가 소수정예 밀착 커피챗-",
+            "amount": ""
+          }
+        }
+      ]
+    }
+  },
+  "todayDeadline": [
+    {
+      "id": "kstartup_179880",
+      "source": "kstartup",
+      "title": "스담스담 13회차 참석자 모집",
+      "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179880",
+      "date": "2026-12-03",
+      "org": "경기도경제과학진흥원",
+      "region": "경기",
+      "category": "사업화",
+      "isTarget": false,
+      "detail": {
+        "period": "2026.11.24(화) 18:00 ~ 2026.12.03(목) 18:00 까지",
+        "eligibility": "",
+        "content": "선배기업 강연 및 브라운백 네트워킹 1. 스타트업 성장사례 공유(주제) AI 창업부터 성장, 그리고 빅테크 기업고객 만들기까지의 여정(강연자) 노타 채명수 대표- 기술 경쟁력을 사업화로 연결하는 전략 및 성장 단계별 주요 과제 소개- 빅테크 기업고객 확보를 위한 준비사항과 고객 접점 확대 경험 공유- 참여기업의 창업·성장 관련 고민을 나누는 질의응답2.참여기업 간 브라운백 네트워킹(도시락 제공)- 기업 운영사례 공유 및 차년도 사업 계획 공유- 네트워킹 도시락 제공",
+        "amount": ""
+      }
+    },
+    {
+      "id": "kstartup_179879",
+      "source": "kstartup",
+      "title": "한국항공대학교 창업보육센터 신규 입주기업 모집 공고(12월 3일까지)",
+      "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179879",
+      "date": "2026-12-03",
+      "org": "한국항공대학교 창업보육센터",
+      "region": "전국",
+      "category": "시설제공",
+      "isTarget": true,
+      "detail": {
+        "period": "2026.11.23(월) 00:01 ~ 2026.12.03(목) 23:59 까지",
+        "eligibility": "",
+        "content": "전문 교육 지원, 네트워킹 지원, 인터넷 전용선 무료, 주차권 및 헬스장 사용료 할인 화상 회의실, 세미나실 무료 이용창업 관련 분야별 전문 교육 지원입주기업 간 교류 협력 및 대학 창업보육센터 입주기업 등과의 대외 네트워킹 행사 지원인터넷 전용선 무료 이용대학도서관 이용 및 주차권/헬스장 할인 제공 등",
+        "amount": ""
+      }
+    },
+    {
+      "id": "kstartup_179871",
+      "source": "kstartup",
+      "title": "[창업행사] IR 피칭·피치덱 완성, 1:1 피치덱 밀착 멘토링까지 한 번에!!!",
+      "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179871",
+      "date": "2026-12-03",
+      "org": "마포청년창업취업지원센터 나루",
+      "region": "전국",
+      "category": "컨설팅/멘토링",
+      "isTarget": true,
+      "detail": {
+        "period": "2026.11.23(월) 10:00 ~ 2026.12.03(목) 14:00 까지",
+        "eligibility": "",
+        "content": "행사 내용 ✔ 13:00~13:30 [선배 창업가 토크] 우승자의 시선 : 경진대회 실전 경험 공유* 2026 마포 청년 창업 아이디어 경진대회 수상자가 전하는 생생한 도전기와 합격 노하우✔ 13:30~15:30 [IR 피칭 클래스] 투자자를 사로잡는 IR 피칭 이론 &실전 실습* 핵심 메시지를 명확하게 전달하고 청중을 설득하는 실전 피칭 스피치 훈련✔ 15:30~16:30 [피치덱 마스터] 한눈에 읽히는 IR 피치덱 설계 및 제작 전략* 투자자의 지갑을 여는 논리적인 스토리라인과 매력적인 피치덱 구성법 ✔ 16:30~18:30 [",
+        "amount": ""
+      }
+    },
+    {
+      "id": "kstartup_179864",
+      "source": "kstartup",
+      "title": "클리마 살롱 : 오피스아워(Officehour)",
+      "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179864",
+      "date": "2026-12-03",
+      "org": "블루포인트파트너스",
+      "region": "전국",
+      "category": "사업화",
+      "isTarget": false,
+      "detail": {
+        "period": "2026.11.23(월) 10:00 ~ 2026.12.03(목) 18:00 까지",
+        "eligibility": "",
+        "content": "오피스아워(Office Hour) 블루포인트 - 초기 투자·사업 전략블루포인트는 새로운 산업과 시장의 ‘첫 시작점(First-in-Class)’을 만드는 혁신 플랫폼으로, 약 400여 개의 기술 스타트업을 발굴·육성해왔습니다. 전문가 기반 액셀러레이팅을 통해 스타트업의 본질적 경쟁력과 성장 가능성을 높이며, 기술 혁신이 실제 산업 변화로 이어지도록 지원합니다. 한국에너지기술연구원 - 기술이전·연구검증·Lab to Startup한국에너지기술연구원은 에너지 기술 개발과 성과 확산을 통해 국가 성장을 도모하는 정부출연 연구기관으로, K-",
+        "amount": ""
+      }
+    }
+  ]
+}
