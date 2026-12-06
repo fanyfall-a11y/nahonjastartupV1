@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-05",
-  "total": 10,
-  "targetCount": 7,
+  "date": "2026-12-06",
+  "total": 3,
+  "targetCount": 2,
   "sources": {
     "mss": {
       "id": "mss",
@@ -39,57 +39,6 @@
       "targetCount": 35,
       "items": [
         {
-          "id": "kstartup_179957",
-          "source": "kstartup",
-          "title": "서울디자인런2026 - 2027 트렌드 노트: 웰니스 라이프스타일에서 찾는 디자인 창업의 힌트",
-          "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179957",
-          "date": "2026-12-09",
-          "org": "(주)오픈놀",
-          "region": "서울",
-          "category": "사업화",
-          "isTarget": true,
-          "detail": {
-            "period": "2026.12.04(금) 10:00 ~ 2026.12.09(수) 18:00 까지",
-            "eligibility": "",
-            "content": "",
-            "amount": ""
-          }
-        },
-        {
-          "id": "kstartup_179956",
-          "source": "kstartup",
-          "title": "[창업 교육] 국내 기업의 해외 진출 및 B2B 영업 전략 (링크드인+AI 활용 노하우)",
-          "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179956",
-          "date": "2026-12-09",
-          "org": "광진경제허브센터",
-          "region": "전국",
-          "category": "창업교육",
-          "isTarget": true,
-          "detail": {
-            "period": "2026.12.04(금) 09:00 ~ 2026.12.09(수) 18:00 까지",
-            "eligibility": "",
-            "content": "",
-            "amount": ""
-          }
-        },
-        {
-          "id": "kstartup_179954",
-          "source": "kstartup",
-          "title": "「벤처확인 도전기업」인증 획득 가능성 진단 평가 신청기업 모집",
-          "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179954",
-          "date": "2026-12-18",
-          "org": "(사)한국중소기업발전협회",
-          "region": "전국",
-          "category": "사업화",
-          "isTarget": false,
-          "detail": {
-            "period": "2026.12.03(목) 00:00 ~ 2026.12.18(금) 19:00 까지",
-            "eligibility": "",
-            "content": "벤처기업 인증 획득 가능성 진단 및 결과보고서 제공 벤처기업 인증 획득 가능성 진단 및 결과보고서 제공",
-            "amount": ""
-          }
-        },
-        {
           "id": "kstartup_179953",
           "source": "kstartup",
           "title": "2027년도 초격차 스타트업 프로젝트 기술 사업화 주관기관 모집 공고",
@@ -103,40 +52,6 @@
             "period": "초격차 스타트업 기술 완성·고도화를 통해 글로벌 진출과 국내·외 스케일업 지원을 위한「초격차 스타트업 프로젝트」주관기관을 다음과 같이 모집 공고합니다.",
             "eligibility": "기술사업화 : 연구소, 공공기관, 대학 등 창업기업 기술사업화를 지원할 수 있는 내·외부 전문기관(조직, 인프라, R&D 등)",
             "content": "",
-            "amount": ""
-          }
-        },
-        {
-          "id": "kstartup_179952",
-          "source": "kstartup",
-          "title": "2027년 서울영커리언스 인턴십 참여기업 모집",
-          "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179952",
-          "date": "2026-12-18",
-          "org": "서울특별시",
-          "region": "서울",
-          "category": "사업화",
-          "isTarget": false,
-          "detail": {
-            "period": "2026.11.30(월) 00:00 ~ 2026.12.18(금) 15:00 까지",
-            "eligibility": "",
-            "content": "인턴십 운영을 위한 운영지원금 전액 인턴십 운영을 위한 운영지원금 전액",
-            "amount": ""
-          }
-        },
-        {
-          "id": "kstartup_179946",
-          "source": "kstartup",
-          "title": "한국 스타트업을 위한 2027년 일본 진출 전략과 방향",
-          "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179946",
-          "date": "2026-12-09",
-          "org": "01Booster Inc.",
-          "region": "전국",
-          "category": "사업화",
-          "isTarget": true,
-          "detail": {
-            "period": "2026.12.02(수) 12:00 ~ 2026.12.07(월) 12:00 까지",
-            "eligibility": "",
-            "content": "특강: 2027년 한국 스타트업의 일본 진출 방향과 전략 패널세션 1: 01Booster Inc., Deloitte Tohmatsu Venture Support Co., Ltd., Ignition Point Venture Partners Inc.패널세션 2: Colorkrew, Crossborder Partners Inc., Classmethod Korea네트워킹: 참석자 및 기관 소개 (일본 기관 및 기업 참여)",
             "amount": ""
           }
         },
@@ -156,43 +71,44 @@
             "content": "",
             "amount": ""
           }
-        },
-        {
-          "id": "kstartup_179931",
-          "source": "kstartup",
-          "title": "2027 상반기 중랑창업지원센터 신규 입주기업 모집",
-          "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179931",
-          "date": "2026-12-18",
-          "org": "중랑창업지원센터",
-          "region": "전국",
-          "category": "시설제공",
-          "isTarget": true,
-          "detail": {
-            "period": "2026.12.04(금) 09:00 ~ 2026.12.18(금) 18:00 까지",
-            "eligibility": "",
-            "content": "지원내용 1. 시설지원- 인터넷 전용 통신망, 컬러 복합기 등- 회의실 및 도서관, 다목적실 (회의, 세미나용), 촬영실 등- 장비대여 : 노트북, 빔프로젝터 등2. 사업지원- 창업․성장 교육 : 창업 및 경영 일반 교육- 1:1 맞춤형 컨설팅 : 법률, 회계, 특허 등 전문가 상담- 정부지원사업 연결 및 신청 방법 컨설팅3. 네트워킹 및 투자유치- 기업 간 아이디어 교류 및 협업- 벤처투자, 정책자금 연계 지원",
-            "amount": ""
-          }
-        },
-        {
-          "id": "kstartup_179908",
-          "source": "kstartup",
-          "title": "2027년 한국장학재단 창업기숙사 입주생 모집 안내",
-          "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179908",
-          "date": "2026-12-22",
-          "org": "한국장학재단",
-          "region": "전국",
-          "category": "시설제공",
-          "isTarget": true,
-          "detail": {
-            "period": "2026.11.27(금) 09:00 ~ 2026.12.22(화) 18:00 까지",
-            "eligibility": "",
-            "content": "주거 공간 및 창업 지원 1. 총 상금 5,000만 원 규모의 창업경진대회 개최 2. 전국 입주생 간 네트워킹 프로그램 운영 3. 글로벌 스타트업 캠프 운영 (’26년 기준, 싱가포르 SWITCH 참관 및 현지 바이어 미팅) 4. 창업 자문프로그램 제공(7개월) 5. PoC, 시제품 제작 및 판로지원, 우수 사례 언론보도",
-            "amount": ""
-          }
         }
       ]
     }
   },
-  "todayDeadline": []
+  "todayDeadline": [
+    {
+      "id": "kstartup_179928",
+      "source": "kstartup",
+      "title": "상지대학교 창업보육센터 12월 스타트업 역량강화 창업교육 참가자 모집",
+      "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179928",
+      "date": "2026-12-06",
+      "org": "상지대학교 창업보육센터",
+      "region": "전국",
+      "category": "창업교육",
+      "isTarget": true,
+      "detail": {
+        "period": "2026.11.25(수) 00:00 ~ 2026.12.06(일) 23:59 까지",
+        "eligibility": "",
+        "content": "",
+        "amount": ""
+      }
+    },
+    {
+      "id": "kstartup_179919",
+      "source": "kstartup",
+      "title": "2026년 한국외대 창업보육센터 입주기업 모집 공고",
+      "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179919",
+      "date": "2026-12-06",
+      "org": "한국외국어대학교 연구산학협력단",
+      "region": "전국",
+      "category": "시설제공",
+      "isTarget": true,
+      "detail": {
+        "period": "2026.11.30(월) 12:00 ~ 2026.12.06(일) 23:59 까지",
+        "eligibility": "",
+        "content": "지원내용 1) 교직원식당2) 주차지원3) 사업활동 지원금4) 근로장학생 배정, 교내시설 이용 등",
+        "amount": ""
+      }
+    }
+  ]
 }
