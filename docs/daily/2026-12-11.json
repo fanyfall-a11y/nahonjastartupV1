@@ -1,0 +1,216 @@
+{
+  "date": "2026-12-11",
+  "total": 6,
+  "targetCount": 2,
+  "sources": {
+    "mss": {
+      "id": "mss",
+      "name": "중소벤처기업부",
+      "icon": "🏛️",
+      "color": "#1a4fa0",
+      "count": 100,
+      "targetCount": 21,
+      "items": [
+        {
+          "id": "mss_1073237",
+          "source": "mss",
+          "title": "2027년 제조기반기업 공정자동화 구축 지원사업 공고",
+          "url": "https://www.mss.go.kr/site/smba/ex/bbs/View.do?cbIdx=310&bcIdx=1073237",
+          "date": "2027-01-21",
+          "org": "제조혁신과",
+          "region": "전국",
+          "category": "사업화",
+          "isTarget": false,
+          "detail": {
+            "period": "2026-12-11 ~ 2027-01-21",
+            "eligibility": "",
+            "content": "2027년 제조기반기업 공정자동화 구축 지원사업 공고를 붙임과 같이 게시합니다.",
+            "amount": ""
+          }
+        },
+        {
+          "id": "mss_1073236",
+          "source": "mss",
+          "title": "2027년도 로봇활용 제조혁신 지원사업 공고",
+          "url": "https://www.mss.go.kr/site/smba/ex/bbs/View.do?cbIdx=310&bcIdx=1073236",
+          "date": "2027-01-21",
+          "org": "제조혁신과",
+          "region": "전국",
+          "category": "사업화",
+          "isTarget": false,
+          "detail": {
+            "period": "2026-12-11 ~ 2027-01-21",
+            "eligibility": "",
+            "content": "2027년도 로봇활용 제조혁신 지원사업 공고를 붙임과 같이 게시합니다.",
+            "amount": ""
+          }
+        },
+        {
+          "id": "mss_1071324",
+          "source": "mss",
+          "title": "2026년 제4차 중소벤처기업부 혁신제품 지정기간 연장(1차) 공고",
+          "url": "https://www.mss.go.kr/site/smba/ex/bbs/View.do?cbIdx=310&bcIdx=1071324",
+          "date": "2026-10-28",
+          "org": "기술개발과",
+          "region": "전국",
+          "category": "사업화",
+          "isTarget": false,
+          "detail": {
+            "period": "2026-09-21 ~ 2026-10-28",
+            "eligibility": "",
+            "content": "중소벤처기업부 공고 제2026-566호<br />\n&nbsp;<br />\n2026년도 제4차 중소벤처기업부 혁신제품 지정기간 연장(1차) 공고<br />\n&nbsp;<br />\n「2026년도 제4차 중소벤처기업부 혁신제품 지정기간 연장(1차)」을 위해 아래와 같이 공고하오니, 1차연장 자격요건에 해당하는 중소기업은 안내에 따라 신청하여 주시기 바랍니다.<br />\n<br />\n&nbsp;○ (대상) 중소벤처기업부 지정 혁신제품 보유기업으로서, <u>기본 지정기간</u><u>(3</u><u>년</u><u>)</u><u>의 만료가 도래",
+            "amount": ""
+          }
+        }
+      ]
+    },
+    "kstartup": {
+      "id": "kstartup",
+      "name": "K-Startup",
+      "icon": "🚀",
+      "color": "#e8360e",
+      "count": 50,
+      "targetCount": 32,
+      "items": [
+        {
+          "id": "kstartup_179980",
+          "source": "kstartup",
+          "title": "2027년 안양산업진흥원 제1차 신규 입주기업 모집 공고",
+          "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179980",
+          "date": "2027-01-06",
+          "org": "안양산업진흥원",
+          "region": "전국",
+          "category": "시설제공",
+          "isTarget": false,
+          "detail": {
+            "period": "2027.01.04(월) 09:00 ~ 2027.01.06(수) 17:00 까지",
+            "eligibility": "",
+            "content": "입주기업 지원사항 1. 입주기업 간 네트워크 형성을 위한 간담회, 문화행사 등2. 전용회선 : 인터넷 전용선 무료 사용 지원, V3백신 지원3. 공용장비(계측장비) : 염가대여 및 공용 장비실 지원4. 사무공간에 필요한 부대시설 (소회의실, 수면실, 샤워실, 휴게실 등) 제공5. 안양시 기업 지원사업 안내6. 진흥원 주최 기술. 경영 세미나 및 포럼 등 네트워킹 프로그램 운영",
+            "amount": ""
+          }
+        },
+        {
+          "id": "kstartup_179953",
+          "source": "kstartup",
+          "title": "2027년도 초격차 스타트업 프로젝트 기술 사업화 주관기관 모집 공고",
+          "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179953",
+          "date": "2026-12-23",
+          "org": "중소벤처기업부 장관",
+          "region": "전국",
+          "category": "사업화",
+          "isTarget": true,
+          "detail": {
+            "period": "초격차 스타트업 기술 완성·고도화를 통해 글로벌 진출과 국내·외 스케일업 지원을 위한「초격차 스타트업 프로젝트」주관기관을 다음과 같이 모집 공고합니다.",
+            "eligibility": "기술사업화 : 연구소, 공공기관, 대학 등 창업기업 기술사업화를 지원할 수 있는 내·외부 전문기관(조직, 인프라, R&D 등)",
+            "content": "",
+            "amount": ""
+          }
+        },
+        {
+          "id": "kstartup_179941",
+          "source": "kstartup",
+          "title": "2027년 창업중심대학 신규 주관기관 모집공고",
+          "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179941",
+          "date": "2026-12-23",
+          "org": "중소벤처기업부",
+          "region": "전국",
+          "category": "사업화",
+          "isTarget": true,
+          "detail": {
+            "period": "대학·청년·지역 창업 활성화를 위해 우수한 창업지원 역량을 보유한 창업중심대학 신규 주관기관을 다음과 같이 모집합니다.",
+            "eligibility": "모집공고문에 따른 신청자격 및 요건을 충족하는 대학\r\n * 자세한 사항은 모집공고문 참조",
+            "content": "",
+            "amount": ""
+          }
+        }
+      ]
+    }
+  },
+  "todayDeadline": [
+    {
+      "id": "kstartup_179943",
+      "source": "kstartup",
+      "title": "2026년 국토교통 창업지원센터 입주기업 추가 모집공고",
+      "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179943",
+      "date": "2026-12-11",
+      "org": "국토교통과학기술진흥원",
+      "region": "전국",
+      "category": "시설제공",
+      "isTarget": true,
+      "detail": {
+        "period": "2026.12.02(수) 10:00 ~ 2026.12.11(금) 18:00 까지",
+        "eligibility": "",
+        "content": "국토교통 창업지원센터 지원내용 - 사무공간 제공, 단계별 교육, 맞춤형 컨설팅, 기술금융(대출·투자) 연계 등*자세한 사항은 공고문 참고",
+        "amount": ""
+      }
+    },
+    {
+      "id": "kstartup_179932",
+      "source": "kstartup",
+      "title": "고려대기술지주(주) 판교인큐베이팅센터 입주기업 모집공고",
+      "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179932",
+      "date": "2026-12-11",
+      "org": "고려대학교기술지주 주식회사  ",
+      "region": "전국",
+      "category": "시설제공",
+      "isTarget": false,
+      "detail": {
+        "period": "2026.12.01(화) 00:00 ~ 2026.12.11(금) 18:00 까지",
+        "eligibility": "",
+        "content": "입주기업 지원내용 - 전용사무공간 제공- 입주기업 대상 맞춤형 사업화 지원 프로그램 제공- (해당시) 고려대학교기술지주 투자검토 및 투자자 네트워크 연결 등",
+        "amount": ""
+      }
+    },
+    {
+      "id": "kstartup_179923",
+      "source": "kstartup",
+      "title": "2027. 마을·청년 공유 플랫폼 어썸332st 카페 창업팀 모집 ",
+      "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179923",
+      "date": "2026-12-11",
+      "org": "중원유스센터",
+      "region": "전국",
+      "category": "사업화",
+      "isTarget": true,
+      "detail": {
+        "period": "2026.12.01(화) 09:00 ~ 2026.12.11(금) 18:00 까지",
+        "eligibility": "",
+        "content": "카페 공간 무상 임대 및 판매수익 100%제공 1. 중원유스센터 1층 어썸카페 무상 임대(관리비 면제)2. 판매 수익은 100% 창업팀에게 귀속 컨설팅 지원 카페 운영, 마켓팅 등 관련 멘토링 지원 사업화 자금 지원 사업화 자금 금300만원 지급",
+        "amount": ""
+      }
+    },
+    {
+      "id": "kstartup_179918",
+      "source": "kstartup",
+      "title": "[부산대학교병원] 「2026년 의료·헬스케어 스타트업 인큐베이터 사업 」기술닥터 프로그램 모집 공고(재공고)",
+      "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179918",
+      "date": "2026-12-11",
+      "org": "부산대학교병원",
+      "region": "부산",
+      "category": "사업화",
+      "isTarget": true,
+      "detail": {
+        "period": "2026.11.30(월) 09:00 ~ 2026.12.11(금) 17:00 까지",
+        "eligibility": "",
+        "content": "기업의 기술적 애로사항 해소를 위한 관련 분야 컨설팅(자문) 비용 지원 - 기업당 최대 1,500천원 ※ 부가가치세 및 지원한도 초과분은 참여기업 부담- 기업당 1건(1개 컨설팅 과제)만 신청 가능",
+        "amount": ""
+      }
+    },
+    {
+      "id": "kstartup_179916",
+      "source": "kstartup",
+      "title": "2027년 DDM 청년창업센터 유니콘 신규 입주기업 모집",
+      "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179916",
+      "date": "2026-12-11",
+      "org": "DDM 청년창업센터 유니콘",
+      "region": "전국",
+      "category": "시설제공",
+      "isTarget": true,
+      "detail": {
+        "period": "2026.11.30(월) 00:00 ~ 2026.12.11(금) 18:00 까지",
+        "eligibility": "",
+        "content": "지원내용 기업별 사업화지원금 외 아카데미, 멘토링, 대기업을 연계한 Open Innovation, 글로벌 진출 프로그램 등을 지원",
+        "amount": ""
+      }
+    }
+  ]
+}
