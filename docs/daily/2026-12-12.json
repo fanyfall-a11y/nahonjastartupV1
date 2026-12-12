@@ -1,0 +1,164 @@
+{
+  "date": "2026-12-12",
+  "total": 8,
+  "targetCount": 4,
+  "sources": {
+    "mss": {
+      "id": "mss",
+      "name": "중소벤처기업부",
+      "icon": "🏛️",
+      "color": "#1a4fa0",
+      "count": 100,
+      "targetCount": 21,
+      "items": [
+        {
+          "id": "mss_1071324",
+          "source": "mss",
+          "title": "2026년 제4차 중소벤처기업부 혁신제품 지정기간 연장(1차) 공고",
+          "url": "https://www.mss.go.kr/site/smba/ex/bbs/View.do?cbIdx=310&bcIdx=1071324",
+          "date": "2026-10-28",
+          "org": "기술개발과",
+          "region": "전국",
+          "category": "사업화",
+          "isTarget": false,
+          "detail": {
+            "period": "2026-09-21 ~ 2026-10-28",
+            "eligibility": "",
+            "content": "중소벤처기업부 공고 제2026-566호<br />\n&nbsp;<br />\n2026년도 제4차 중소벤처기업부 혁신제품 지정기간 연장(1차) 공고<br />\n&nbsp;<br />\n「2026년도 제4차 중소벤처기업부 혁신제품 지정기간 연장(1차)」을 위해 아래와 같이 공고하오니, 1차연장 자격요건에 해당하는 중소기업은 안내에 따라 신청하여 주시기 바랍니다.<br />\n<br />\n&nbsp;○ (대상) 중소벤처기업부 지정 혁신제품 보유기업으로서, <u>기본 지정기간</u><u>(3</u><u>년</u><u>)</u><u>의 만료가 도래",
+            "amount": ""
+          }
+        }
+      ]
+    },
+    "kstartup": {
+      "id": "kstartup",
+      "name": "K-Startup",
+      "icon": "🚀",
+      "color": "#e8360e",
+      "count": 50,
+      "targetCount": 30,
+      "items": [
+        {
+          "id": "kstartup_179986",
+          "source": "kstartup",
+          "title": "2026년 스타트업 전문 분야 컨설팅 WEEK 참여자 모집",
+          "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179986",
+          "date": "2026-12-16",
+          "org": "광진경제허브센터",
+          "region": "전국",
+          "category": "컨설팅/멘토링",
+          "isTarget": true,
+          "detail": {
+            "period": "2026.12.10(목) 18:00 ~ 2026.12.16(수) 18:00 까지",
+            "eligibility": "",
+            "content": "",
+            "amount": ""
+          }
+        },
+        {
+          "id": "kstartup_179985",
+          "source": "kstartup",
+          "title": "국민대학교 AX-Startup 부트캠프 3기 참가자 모집(AI 실무교육)",
+          "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179985",
+          "date": "2027-01-05",
+          "org": "국민대학교 글로벌창업벤처대학원",
+          "region": "전국",
+          "category": "창업교육",
+          "isTarget": false,
+          "detail": {
+            "period": "2026.12.10(목) 17:00 ~ 2027.01.05(화) 23:59 까지",
+            "eligibility": "",
+            "content": "",
+            "amount": ""
+          }
+        },
+        {
+          "id": "kstartup_179984",
+          "source": "kstartup",
+          "title": "[KEA] 2026년도 IoT가전 개발지원 및 데이터 분석 수요기업 모집",
+          "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179984",
+          "date": "2026-12-30",
+          "org": "한국전자정보통신산업진흥회",
+          "region": "전국",
+          "category": "사업화",
+          "isTarget": false,
+          "detail": {
+            "period": "2026.12.10(목) 00:00 ~ 2026.12.30(수) 23:59 까지",
+            "eligibility": "",
+            "content": "지원분야 1) IoT 가전 개발 및 IoT인프라 제공2) 빅데이터 분석 모델 개발 지원3) 가전 AI학습데이터 컨설팅",
+            "amount": ""
+          }
+        },
+        {
+          "id": "kstartup_179983",
+          "source": "kstartup",
+          "title": "한국항공대학교 창업보육센터 신규 입주기업 모집 공고(12월 20일까지)",
+          "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179983",
+          "date": "2026-12-20",
+          "org": "한국항공대학교 창업보육센터",
+          "region": "전국",
+          "category": "시설제공",
+          "isTarget": true,
+          "detail": {
+            "period": "2026.12.08(화) 00:01 ~ 2026.12.20(일) 23:59 까지",
+            "eligibility": "",
+            "content": "전문 교육 지원, 네트워킹 지원, 인터넷 전용선 무료, 주차권 및 헬스장 사용료 할인 화상 회의실, 세미나실 무료 이용창업 관련 분야별 전문 교육 지원입주기업 간 교류 협력 및 대학 창업보육센터 입주기업 등과의 대외 네트워킹 행사 지원인터넷 전용선 무료 이용대학도서관 이용 및 주차권/헬스장 할인 제공 등",
+            "amount": ""
+          }
+        },
+        {
+          "id": "kstartup_179979",
+          "source": "kstartup",
+          "title": "2026 디캠프 배치 10기 모집 공고",
+          "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179979",
+          "date": "2027-01-05",
+          "org": "재단법인 은행권청년창업재단",
+          "region": "전국",
+          "category": "창업교육",
+          "isTarget": false,
+          "detail": {
+            "period": "2026.12.07(월) 09:00 ~ 2027.01.05(화) 23:59 까지",
+            "eligibility": "",
+            "content": "투자, 전담 멘토링, 전문 자문, 사업 기회 연결, 업무 공간 및 패밀리 베네핏 1. 기업별 맞춤형 육성- 기본육성 6개월: 기업별 성장 과제 해결을 위한 전문가 1:1 코칭- 집중육성 6개월: 선정 기업 대상 전담 멘토 및 실행 코치 지원- 마케팅, 세일즈, 프로덕트, HR 등 분야별 성장 지원2. 투자 검토 및 후속투자 지원- 선발 과정에서 디캠프 및 파트너 VC의 투자 검토- 기업당 최대 20억 원 직접투자 검토(후속투자 포함)- 국내외 약 80개 VC 네트워크 및 1,300억 원 이상의 재단 연관기업 주목적 투자 재원3. 전",
+            "amount": ""
+          }
+        },
+        {
+          "id": "kstartup_179953",
+          "source": "kstartup",
+          "title": "2027년도 초격차 스타트업 프로젝트 기술 사업화 주관기관 모집 공고",
+          "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179953",
+          "date": "2026-12-23",
+          "org": "중소벤처기업부 장관",
+          "region": "전국",
+          "category": "사업화",
+          "isTarget": true,
+          "detail": {
+            "period": "초격차 스타트업 기술 완성·고도화를 통해 글로벌 진출과 국내·외 스케일업 지원을 위한「초격차 스타트업 프로젝트」주관기관을 다음과 같이 모집 공고합니다.",
+            "eligibility": "기술사업화 : 연구소, 공공기관, 대학 등 창업기업 기술사업화를 지원할 수 있는 내·외부 전문기관(조직, 인프라, R&D 등)",
+            "content": "",
+            "amount": ""
+          }
+        },
+        {
+          "id": "kstartup_179941",
+          "source": "kstartup",
+          "title": "2027년 창업중심대학 신규 주관기관 모집공고",
+          "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179941",
+          "date": "2026-12-23",
+          "org": "중소벤처기업부",
+          "region": "전국",
+          "category": "사업화",
+          "isTarget": true,
+          "detail": {
+            "period": "대학·청년·지역 창업 활성화를 위해 우수한 창업지원 역량을 보유한 창업중심대학 신규 주관기관을 다음과 같이 모집합니다.",
+            "eligibility": "모집공고문에 따른 신청자격 및 요건을 충족하는 대학\r\n * 자세한 사항은 모집공고문 참조",
+            "content": "",
+            "amount": ""
+          }
+        }
+      ]
+    }
+  },
+  "todayDeadline": []
+}
