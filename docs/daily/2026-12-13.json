@@ -1,0 +1,165 @@
+{
+  "date": "2026-12-13",
+  "total": 3,
+  "targetCount": 2,
+  "sources": {
+    "mss": {
+      "id": "mss",
+      "name": "중소벤처기업부",
+      "icon": "🏛️",
+      "color": "#1a4fa0",
+      "count": 100,
+      "targetCount": 21,
+      "items": [
+        {
+          "id": "mss_1071324",
+          "source": "mss",
+          "title": "2026년 제4차 중소벤처기업부 혁신제품 지정기간 연장(1차) 공고",
+          "url": "https://www.mss.go.kr/site/smba/ex/bbs/View.do?cbIdx=310&bcIdx=1071324",
+          "date": "2026-10-28",
+          "org": "기술개발과",
+          "region": "전국",
+          "category": "사업화",
+          "isTarget": false,
+          "detail": {
+            "period": "2026-09-21 ~ 2026-10-28",
+            "eligibility": "",
+            "content": "중소벤처기업부 공고 제2026-566호<br />\n&nbsp;<br />\n2026년도 제4차 중소벤처기업부 혁신제품 지정기간 연장(1차) 공고<br />\n&nbsp;<br />\n「2026년도 제4차 중소벤처기업부 혁신제품 지정기간 연장(1차)」을 위해 아래와 같이 공고하오니, 1차연장 자격요건에 해당하는 중소기업은 안내에 따라 신청하여 주시기 바랍니다.<br />\n<br />\n&nbsp;○ (대상) 중소벤처기업부 지정 혁신제품 보유기업으로서, <u>기본 지정기간</u><u>(3</u><u>년</u><u>)</u><u>의 만료가 도래",
+            "amount": ""
+          }
+        }
+      ]
+    },
+    "kstartup": {
+      "id": "kstartup",
+      "name": "K-Startup",
+      "icon": "🚀",
+      "color": "#e8360e",
+      "count": 50,
+      "targetCount": 30,
+      "items": [
+        {
+          "id": "kstartup_179953",
+          "source": "kstartup",
+          "title": "2027년도 초격차 스타트업 프로젝트 기술 사업화 주관기관 모집 공고",
+          "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179953",
+          "date": "2026-12-23",
+          "org": "중소벤처기업부 장관",
+          "region": "전국",
+          "category": "사업화",
+          "isTarget": true,
+          "detail": {
+            "period": "초격차 스타트업 기술 완성·고도화를 통해 글로벌 진출과 국내·외 스케일업 지원을 위한「초격차 스타트업 프로젝트」주관기관을 다음과 같이 모집 공고합니다.",
+            "eligibility": "기술사업화 : 연구소, 공공기관, 대학 등 창업기업 기술사업화를 지원할 수 있는 내·외부 전문기관(조직, 인프라, R&D 등)",
+            "content": "",
+            "amount": ""
+          }
+        },
+        {
+          "id": "kstartup_179941",
+          "source": "kstartup",
+          "title": "2027년 창업중심대학 신규 주관기관 모집공고",
+          "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179941",
+          "date": "2026-12-23",
+          "org": "중소벤처기업부",
+          "region": "전국",
+          "category": "사업화",
+          "isTarget": true,
+          "detail": {
+            "period": "대학·청년·지역 창업 활성화를 위해 우수한 창업지원 역량을 보유한 창업중심대학 신규 주관기관을 다음과 같이 모집합니다.",
+            "eligibility": "모집공고문에 따른 신청자격 및 요건을 충족하는 대학\r\n * 자세한 사항은 모집공고문 참조",
+            "content": "",
+            "amount": ""
+          }
+        }
+      ]
+    }
+  },
+  "todayDeadline": [
+    {
+      "id": "kstartup_179975",
+      "source": "kstartup",
+      "title": "2026년 모두의 창업 재도전 프로그램 2회차 \"Startup Re– AI로 다시 만드는 창업 아이디어\"  참여자 모집",
+      "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179975",
+      "date": "2026-12-13",
+      "org": "관악중소벤처진흥원",
+      "region": "전국",
+      "category": "사업화",
+      "isTarget": true,
+      "detail": {
+        "period": "2026.12.08(화) 16:30 ~ 2026.12.13(일) 23:59 까지",
+        "eligibility": "",
+        "content": "참여혜택 · 클로드(Claude) 1개월 이용권 증정 (선착순)· 점심 식사 제공· 모두의 창업 이해 및 생성형 AI 활용 실무 교육· 분야 별 창업 전문가 1:1 멘토링*클로드(Claude) 1개월 이용권 지급 기준① 구글폼 선착순 신청자 우선 지급② 행사 당일 오전 10시 10분까지 현장 도착(접수) 완료※ ①②를 모두 충족한 분께 지급하며, 10시 10분 이후 도착 시 지급 대상에서 제외됩니다.",
+        "amount": ""
+      }
+    },
+    {
+      "id": "kstartup_179950",
+      "source": "kstartup",
+      "title": "경기창업혁신공간 서부권 「스담스담」(오픈 네트워킹) 5회차",
+      "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179950",
+      "date": "2026-12-13",
+      "org": "경기도경제과학진흥",
+      "region": "경기",
+      "category": "시설제공",
+      "isTarget": true,
+      "detail": {
+        "period": "2026.12.03(목) 12:00 ~ 2026.12.13(일) 18:00 까지",
+        "eligibility": "",
+        "content": "대기업 협업 및 오픈이노베이션 전문가 강연 및 브라운백 네트워킹 1. 전문가 강연 및 질의응답(주제) 스타트업의 성장, 대기업과의 협업에서 기회를 찾다– LG SUPERSTART를 통해 알아보는 오픈이노베이션 실전 전략 –★ LG 오픈이노베이션 플랫폼 SUPERSTART 소개★ 대기업의 스타트업 선정 기준 및 협업 제안 전략★ 실제 PoC 협업 사례 및 사업화 전략2.참여기업 간 브라운백 네트워킹( 간단한 도시락 제공)- 스타트업 간 사업 경험 및 인사이트 공유- 참여기업 대상 네트워킹을 위한 간단한 도시락 제공",
+        "amount": ""
+      }
+    },
+    {
+      "id": "kstartup_179948",
+      "source": "kstartup",
+      "title": "[유디임팩트] 2026 언더우먼 임팩트 커뮤니티 6기 Global 트랙 참여기업 모집",
+      "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179948",
+      "date": "2026-12-13",
+      "org": "유디임팩트",
+      "region": "전국",
+      "category": "사업화",
+      "isTarget": false,
+      "detail": {
+        "period": "2026.12.03(목) 00:00 ~ 2026.12.13(일) 23:59 까지",
+        "eligibility": "",
+        "content": "",
+        "amount": ""
+      }
+    },
+    {
+      "id": "kstartup_179926",
+      "source": "kstartup",
+      "title": "[강남넥스트허브] 2026 강남 넥스트허브 9회차 신규입주기업 모집",
+      "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179926",
+      "date": "2026-12-13",
+      "org": "서울특별시 강남구청",
+      "region": "서울",
+      "category": "시설제공",
+      "isTarget": false,
+      "detail": {
+        "period": "2026.11.30(월) 16:00 ~ 2026.12.13(일) 23:59 까지",
+        "eligibility": "",
+        "content": "입주 공간 및 액셀러레이팅 프로그램 제공 - 맞춤형 액셀러레이팅 프로그램 제공- 사무공간 및 공용 부대 편의시설 제공- 투자유치를 위한 데모데이 참여 기회 제공- 입주기업 사업화 지원 및 창업가거리 네트워크 지원",
+        "amount": ""
+      }
+    },
+    {
+      "id": "kstartup_179905",
+      "source": "kstartup",
+      "title": "2026년 제2차 공간정보 창업지원센터 입주기업 모집공고",
+      "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179905",
+      "date": "2026-12-13",
+      "org": "한국국토정보공사",
+      "region": "전국",
+      "category": "시설제공",
+      "isTarget": true,
+      "detail": {
+        "period": "2026.11.26(목) 00:00 ~ 2026.12.13(일) 23:59 까지",
+        "eligibility": "",
+        "content": "입주공간, 창업프로그램 등 - 입주공간: 전액 무상- 창업프로그램: 국내외 전시회 참가, 투자유치, 기업마케팅 지원 등",
+        "amount": ""
+      }
+    }
+  ]
+}

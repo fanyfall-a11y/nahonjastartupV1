@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-12",
-  "total": 8,
-  "targetCount": 4,
+  "date": "2026-12-13",
+  "total": 3,
+  "targetCount": 2,
   "sources": {
     "mss": {
       "id": "mss",
@@ -39,91 +39,6 @@
       "targetCount": 30,
       "items": [
         {
-          "id": "kstartup_179986",
-          "source": "kstartup",
-          "title": "2026년 스타트업 전문 분야 컨설팅 WEEK 참여자 모집",
-          "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179986",
-          "date": "2026-12-16",
-          "org": "광진경제허브센터",
-          "region": "전국",
-          "category": "컨설팅/멘토링",
-          "isTarget": true,
-          "detail": {
-            "period": "2026.12.10(목) 18:00 ~ 2026.12.16(수) 18:00 까지",
-            "eligibility": "",
-            "content": "",
-            "amount": ""
-          }
-        },
-        {
-          "id": "kstartup_179985",
-          "source": "kstartup",
-          "title": "국민대학교 AX-Startup 부트캠프 3기 참가자 모집(AI 실무교육)",
-          "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179985",
-          "date": "2027-01-05",
-          "org": "국민대학교 글로벌창업벤처대학원",
-          "region": "전국",
-          "category": "창업교육",
-          "isTarget": false,
-          "detail": {
-            "period": "2026.12.10(목) 17:00 ~ 2027.01.05(화) 23:59 까지",
-            "eligibility": "",
-            "content": "",
-            "amount": ""
-          }
-        },
-        {
-          "id": "kstartup_179984",
-          "source": "kstartup",
-          "title": "[KEA] 2026년도 IoT가전 개발지원 및 데이터 분석 수요기업 모집",
-          "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179984",
-          "date": "2026-12-30",
-          "org": "한국전자정보통신산업진흥회",
-          "region": "전국",
-          "category": "사업화",
-          "isTarget": false,
-          "detail": {
-            "period": "2026.12.10(목) 00:00 ~ 2026.12.30(수) 23:59 까지",
-            "eligibility": "",
-            "content": "지원분야 1) IoT 가전 개발 및 IoT인프라 제공2) 빅데이터 분석 모델 개발 지원3) 가전 AI학습데이터 컨설팅",
-            "amount": ""
-          }
-        },
-        {
-          "id": "kstartup_179983",
-          "source": "kstartup",
-          "title": "한국항공대학교 창업보육센터 신규 입주기업 모집 공고(12월 20일까지)",
-          "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179983",
-          "date": "2026-12-20",
-          "org": "한국항공대학교 창업보육센터",
-          "region": "전국",
-          "category": "시설제공",
-          "isTarget": true,
-          "detail": {
-            "period": "2026.12.08(화) 00:01 ~ 2026.12.20(일) 23:59 까지",
-            "eligibility": "",
-            "content": "전문 교육 지원, 네트워킹 지원, 인터넷 전용선 무료, 주차권 및 헬스장 사용료 할인 화상 회의실, 세미나실 무료 이용창업 관련 분야별 전문 교육 지원입주기업 간 교류 협력 및 대학 창업보육센터 입주기업 등과의 대외 네트워킹 행사 지원인터넷 전용선 무료 이용대학도서관 이용 및 주차권/헬스장 할인 제공 등",
-            "amount": ""
-          }
-        },
-        {
-          "id": "kstartup_179979",
-          "source": "kstartup",
-          "title": "2026 디캠프 배치 10기 모집 공고",
-          "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179979",
-          "date": "2027-01-05",
-          "org": "재단법인 은행권청년창업재단",
-          "region": "전국",
-          "category": "창업교육",
-          "isTarget": false,
-          "detail": {
-            "period": "2026.12.07(월) 09:00 ~ 2027.01.05(화) 23:59 까지",
-            "eligibility": "",
-            "content": "투자, 전담 멘토링, 전문 자문, 사업 기회 연결, 업무 공간 및 패밀리 베네핏 1. 기업별 맞춤형 육성- 기본육성 6개월: 기업별 성장 과제 해결을 위한 전문가 1:1 코칭- 집중육성 6개월: 선정 기업 대상 전담 멘토 및 실행 코치 지원- 마케팅, 세일즈, 프로덕트, HR 등 분야별 성장 지원2. 투자 검토 및 후속투자 지원- 선발 과정에서 디캠프 및 파트너 VC의 투자 검토- 기업당 최대 20억 원 직접투자 검토(후속투자 포함)- 국내외 약 80개 VC 네트워크 및 1,300억 원 이상의 재단 연관기업 주목적 투자 재원3. 전",
-            "amount": ""
-          }
-        },
-        {
           "id": "kstartup_179953",
           "source": "kstartup",
           "title": "2027년도 초격차 스타트업 프로젝트 기술 사업화 주관기관 모집 공고",
@@ -160,5 +75,91 @@
       ]
     }
   },
-  "todayDeadline": []
+  "todayDeadline": [
+    {
+      "id": "kstartup_179975",
+      "source": "kstartup",
+      "title": "2026년 모두의 창업 재도전 프로그램 2회차 \"Startup Re– AI로 다시 만드는 창업 아이디어\"  참여자 모집",
+      "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179975",
+      "date": "2026-12-13",
+      "org": "관악중소벤처진흥원",
+      "region": "전국",
+      "category": "사업화",
+      "isTarget": true,
+      "detail": {
+        "period": "2026.12.08(화) 16:30 ~ 2026.12.13(일) 23:59 까지",
+        "eligibility": "",
+        "content": "참여혜택 · 클로드(Claude) 1개월 이용권 증정 (선착순)· 점심 식사 제공· 모두의 창업 이해 및 생성형 AI 활용 실무 교육· 분야 별 창업 전문가 1:1 멘토링*클로드(Claude) 1개월 이용권 지급 기준① 구글폼 선착순 신청자 우선 지급② 행사 당일 오전 10시 10분까지 현장 도착(접수) 완료※ ①②를 모두 충족한 분께 지급하며, 10시 10분 이후 도착 시 지급 대상에서 제외됩니다.",
+        "amount": ""
+      }
+    },
+    {
+      "id": "kstartup_179950",
+      "source": "kstartup",
+      "title": "경기창업혁신공간 서부권 「스담스담」(오픈 네트워킹) 5회차",
+      "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179950",
+      "date": "2026-12-13",
+      "org": "경기도경제과학진흥",
+      "region": "경기",
+      "category": "시설제공",
+      "isTarget": true,
+      "detail": {
+        "period": "2026.12.03(목) 12:00 ~ 2026.12.13(일) 18:00 까지",
+        "eligibility": "",
+        "content": "대기업 협업 및 오픈이노베이션 전문가 강연 및 브라운백 네트워킹 1. 전문가 강연 및 질의응답(주제) 스타트업의 성장, 대기업과의 협업에서 기회를 찾다– LG SUPERSTART를 통해 알아보는 오픈이노베이션 실전 전략 –★ LG 오픈이노베이션 플랫폼 SUPERSTART 소개★ 대기업의 스타트업 선정 기준 및 협업 제안 전략★ 실제 PoC 협업 사례 및 사업화 전략2.참여기업 간 브라운백 네트워킹( 간단한 도시락 제공)- 스타트업 간 사업 경험 및 인사이트 공유- 참여기업 대상 네트워킹을 위한 간단한 도시락 제공",
+        "amount": ""
+      }
+    },
+    {
+      "id": "kstartup_179948",
+      "source": "kstartup",
+      "title": "[유디임팩트] 2026 언더우먼 임팩트 커뮤니티 6기 Global 트랙 참여기업 모집",
+      "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179948",
+      "date": "2026-12-13",
+      "org": "유디임팩트",
+      "region": "전국",
+      "category": "사업화",
+      "isTarget": false,
+      "detail": {
+        "period": "2026.12.03(목) 00:00 ~ 2026.12.13(일) 23:59 까지",
+        "eligibility": "",
+        "content": "",
+        "amount": ""
+      }
+    },
+    {
+      "id": "kstartup_179926",
+      "source": "kstartup",
+      "title": "[강남넥스트허브] 2026 강남 넥스트허브 9회차 신규입주기업 모집",
+      "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179926",
+      "date": "2026-12-13",
+      "org": "서울특별시 강남구청",
+      "region": "서울",
+      "category": "시설제공",
+      "isTarget": false,
+      "detail": {
+        "period": "2026.11.30(월) 16:00 ~ 2026.12.13(일) 23:59 까지",
+        "eligibility": "",
+        "content": "입주 공간 및 액셀러레이팅 프로그램 제공 - 맞춤형 액셀러레이팅 프로그램 제공- 사무공간 및 공용 부대 편의시설 제공- 투자유치를 위한 데모데이 참여 기회 제공- 입주기업 사업화 지원 및 창업가거리 네트워크 지원",
+        "amount": ""
+      }
+    },
+    {
+      "id": "kstartup_179905",
+      "source": "kstartup",
+      "title": "2026년 제2차 공간정보 창업지원센터 입주기업 모집공고",
+      "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179905",
+      "date": "2026-12-13",
+      "org": "한국국토정보공사",
+      "region": "전국",
+      "category": "시설제공",
+      "isTarget": true,
+      "detail": {
+        "period": "2026.11.26(목) 00:00 ~ 2026.12.13(일) 23:59 까지",
+        "eligibility": "",
+        "content": "입주공간, 창업프로그램 등 - 입주공간: 전액 무상- 창업프로그램: 국내외 전시회 참가, 투자유치, 기업마케팅 지원 등",
+        "amount": ""
+      }
+    }
+  ]
 }
