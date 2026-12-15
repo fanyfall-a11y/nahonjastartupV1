@@ -1,0 +1,216 @@
+{
+  "date": "2026-12-16",
+  "total": 6,
+  "targetCount": 4,
+  "sources": {
+    "mss": {
+      "id": "mss",
+      "name": "중소벤처기업부",
+      "icon": "🏛️",
+      "color": "#1a4fa0",
+      "count": 100,
+      "targetCount": 22,
+      "items": [
+        {
+          "id": "mss_1073327",
+          "source": "mss",
+          "title": "｢소상공인 경영안정 바우처 지원사업｣ 시행 수정 공고",
+          "url": "https://www.mss.go.kr/site/smba/ex/bbs/View.do?cbIdx=310&bcIdx=1073327",
+          "date": "2026-12-31",
+          "org": "소상공인경영안정지원과",
+          "region": "전국",
+          "category": "사업화",
+          "isTarget": true,
+          "detail": {
+            "period": "2026-02-09 ~ 2026-12-31",
+            "eligibility": "",
+            "content": "<br />\n&quot;2026년도 소상공인 경영안정 바우처 지원사업&quot; 시행계획을 다음과 같이 시행 수정 공고합니다.<br />\n<br />\n&lt;주요 변경사항&gt;<br />\n<br />\nㅇ 접수 마감일 변경 : 2026년 12월 31일(목) 18시까지<br />\n<br />\nㅇ 바우처 사용 기한 변경 : 2027년 2월 26일(금)까지<br />\n&nbsp;",
+            "amount": ""
+          }
+        },
+        {
+          "id": "mss_1073326",
+          "source": "mss",
+          "title": "2027년 제조기반기업 공정자동화 구축 지원사업 수정 공고",
+          "url": "https://www.mss.go.kr/site/smba/ex/bbs/View.do?cbIdx=310&bcIdx=1073326",
+          "date": "2027-01-21",
+          "org": "제조혁신과",
+          "region": "전국",
+          "category": "사업화",
+          "isTarget": false,
+          "detail": {
+            "period": "2026-12-11 ~ 2027-01-21",
+            "eligibility": "",
+            "content": "<br />\n2027년 제조기반기업 공정자동화 구축 지원사업 수정 공고를 붙임과 같이 게시합니다.",
+            "amount": ""
+          }
+        },
+        {
+          "id": "mss_1071324",
+          "source": "mss",
+          "title": "2026년 제4차 중소벤처기업부 혁신제품 지정기간 연장(1차) 공고",
+          "url": "https://www.mss.go.kr/site/smba/ex/bbs/View.do?cbIdx=310&bcIdx=1071324",
+          "date": "2026-10-28",
+          "org": "기술개발과",
+          "region": "전국",
+          "category": "사업화",
+          "isTarget": false,
+          "detail": {
+            "period": "2026-09-21 ~ 2026-10-28",
+            "eligibility": "",
+            "content": "중소벤처기업부 공고 제2026-566호<br />\n&nbsp;<br />\n2026년도 제4차 중소벤처기업부 혁신제품 지정기간 연장(1차) 공고<br />\n&nbsp;<br />\n「2026년도 제4차 중소벤처기업부 혁신제품 지정기간 연장(1차)」을 위해 아래와 같이 공고하오니, 1차연장 자격요건에 해당하는 중소기업은 안내에 따라 신청하여 주시기 바랍니다.<br />\n<br />\n&nbsp;○ (대상) 중소벤처기업부 지정 혁신제품 보유기업으로서, <u>기본 지정기간</u><u>(3</u><u>년</u><u>)</u><u>의 만료가 도래",
+            "amount": ""
+          }
+        }
+      ]
+    },
+    "kstartup": {
+      "id": "kstartup",
+      "name": "K-Startup",
+      "icon": "🚀",
+      "color": "#e8360e",
+      "count": 50,
+      "targetCount": 27,
+      "items": [
+        {
+          "id": "kstartup_179999",
+          "source": "kstartup",
+          "title": "2027년 글로벌스타트업페스티벌(컴업) 주관기관 모집 공고",
+          "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179999",
+          "date": "2027-01-07",
+          "org": "중소벤처기업부",
+          "region": "전국",
+          "category": "글로벌",
+          "isTarget": true,
+          "detail": {
+            "period": "2026.12.21(월) 09:00 ~ 2027.01.07(목) 16:00 까지",
+            "eligibility": "",
+            "content": "정부보조금 10억원 내외 * 사업설명회 : 2026. 12. 17.(목), 14:00 / 글로벌스타트업센터(서울특별시 강남구 역삼로 165 1층)** 상세내용 공고문 참고",
+            "amount": ""
+          }
+        },
+        {
+          "id": "kstartup_179953",
+          "source": "kstartup",
+          "title": "2027년도 초격차 스타트업 프로젝트 기술 사업화 주관기관 모집 공고",
+          "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179953",
+          "date": "2026-12-23",
+          "org": "중소벤처기업부 장관",
+          "region": "전국",
+          "category": "사업화",
+          "isTarget": true,
+          "detail": {
+            "period": "초격차 스타트업 기술 완성·고도화를 통해 글로벌 진출과 국내·외 스케일업 지원을 위한「초격차 스타트업 프로젝트」주관기관을 다음과 같이 모집 공고합니다.",
+            "eligibility": "기술사업화 : 연구소, 공공기관, 대학 등 창업기업 기술사업화를 지원할 수 있는 내·외부 전문기관(조직, 인프라, R&D 등)",
+            "content": "",
+            "amount": ""
+          }
+        },
+        {
+          "id": "kstartup_179941",
+          "source": "kstartup",
+          "title": "2027년 창업중심대학 신규 주관기관 모집공고",
+          "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179941",
+          "date": "2026-12-23",
+          "org": "중소벤처기업부",
+          "region": "전국",
+          "category": "사업화",
+          "isTarget": true,
+          "detail": {
+            "period": "대학·청년·지역 창업 활성화를 위해 우수한 창업지원 역량을 보유한 창업중심대학 신규 주관기관을 다음과 같이 모집합니다.",
+            "eligibility": "모집공고문에 따른 신청자격 및 요건을 충족하는 대학\r\n * 자세한 사항은 모집공고문 참조",
+            "content": "",
+            "amount": ""
+          }
+        }
+      ]
+    }
+  },
+  "todayDeadline": [
+    {
+      "id": "kstartup_179986",
+      "source": "kstartup",
+      "title": "2026년 스타트업 전문 분야 컨설팅 WEEK 참여자 모집",
+      "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179986",
+      "date": "2026-12-16",
+      "org": "광진경제허브센터",
+      "region": "전국",
+      "category": "컨설팅/멘토링",
+      "isTarget": true,
+      "detail": {
+        "period": "2026.12.10(목) 18:00 ~ 2026.12.16(수) 18:00 까지",
+        "eligibility": "",
+        "content": "",
+        "amount": ""
+      }
+    },
+    {
+      "id": "kstartup_179974",
+      "source": "kstartup",
+      "title": "2026 GIPA 스마트테크 사업 성과공유회 개최",
+      "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179974",
+      "date": "2026-12-16",
+      "org": "고양산업진흥원",
+      "region": "전국",
+      "category": "사업화",
+      "isTarget": false,
+      "detail": {
+        "period": "2026.12.09(수) 09:00 ~ 2026.12.16(수) 14:00 까지",
+        "eligibility": "",
+        "content": "기념품 및 케이터링 제공 여행용 파우치, 양우산, 접의식 의자, 칫솔세트, 케이터링 제공",
+        "amount": ""
+      }
+    },
+    {
+      "id": "kstartup_179964",
+      "source": "kstartup",
+      "title": " 2026 극지 데이터 융합 스케일업' 최종 데모데이 참관객 모집 공고",
+      "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179964",
+      "date": "2026-12-16",
+      "org": "극지연구소",
+      "region": "전국",
+      "category": "사업화",
+      "isTarget": false,
+      "detail": {
+        "period": "2026.12.05(토) 09:00 ~ 2026.12.16(수) 23:59 까지",
+        "eligibility": "",
+        "content": "행사 주요 프로그램 • 특별강연: 이원영 박사 및 코코의 인사이트 특별강연• 최종 성과발표: 극지연구소와 협업한 스타트업 10개사의 실증(PoC) 성과 및 사업화 모델 발표• 기업 전시: 참여기업별 극지 데이터·기술 활용 서비스 및 실증 성과 소개• 참관객 모의펀딩: 가상 투자금을 활용한 스타트업 모의투자 및 우수기업 선정 참여• 네트워킹 및 이벤트: 스타트업·투자자·연구기관 관계자 간 교류 및 현장 경품 추첨",
+        "amount": ""
+      }
+    },
+    {
+      "id": "kstartup_179963",
+      "source": "kstartup",
+      "title": "2027년 창업 및 충북지역기업지원사업설명회",
+      "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179963",
+      "date": "2026-12-16",
+      "org": "충북대학교 글로벌(G)테크벤처센터",
+      "region": "충북",
+      "category": "사업화",
+      "isTarget": true,
+      "detail": {
+        "period": "2026.12.04(금) 09:00 ~ 2026.12.16(수) 18:00 까지",
+        "eligibility": "",
+        "content": "창업 및 기업지원사업 안내·상담 - 창업지원사업 및 기업지원사업 안내- 수출기업지원사업 안내- 지식재산 관련 기업지원사업 안내- 창업유관기관 사업상담(필요시)- 기술사업화 및 기술이전 상담회",
+        "amount": ""
+      }
+    },
+    {
+      "id": "kstartup_179961",
+      "source": "kstartup",
+      "title": "2026년 강북창업지원센터 12월 창업상담 프로그램 참가자 모집",
+      "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179961",
+      "date": "2026-12-16",
+      "org": "강북창업지원센터",
+      "region": "전국",
+      "category": "시설제공",
+      "isTarget": true,
+      "detail": {
+        "period": "2026.12.04(금) 16:00 ~ 2026.12.16(수) 23:59 까지",
+        "eligibility": "",
+        "content": "",
+        "amount": ""
+      }
+    }
+  ]
+}
