@@ -1,7 +1,7 @@
 {
   "date": "2026-12-16",
-  "total": 6,
-  "targetCount": 4,
+  "total": 3,
+  "targetCount": 2,
   "sources": {
     "mss": {
       "id": "mss",
@@ -11,40 +11,6 @@
       "count": 100,
       "targetCount": 22,
       "items": [
-        {
-          "id": "mss_1073327",
-          "source": "mss",
-          "title": "｢소상공인 경영안정 바우처 지원사업｣ 시행 수정 공고",
-          "url": "https://www.mss.go.kr/site/smba/ex/bbs/View.do?cbIdx=310&bcIdx=1073327",
-          "date": "2026-12-31",
-          "org": "소상공인경영안정지원과",
-          "region": "전국",
-          "category": "사업화",
-          "isTarget": true,
-          "detail": {
-            "period": "2026-02-09 ~ 2026-12-31",
-            "eligibility": "",
-            "content": "<br />\n&quot;2026년도 소상공인 경영안정 바우처 지원사업&quot; 시행계획을 다음과 같이 시행 수정 공고합니다.<br />\n<br />\n&lt;주요 변경사항&gt;<br />\n<br />\nㅇ 접수 마감일 변경 : 2026년 12월 31일(목) 18시까지<br />\n<br />\nㅇ 바우처 사용 기한 변경 : 2027년 2월 26일(금)까지<br />\n&nbsp;",
-            "amount": ""
-          }
-        },
-        {
-          "id": "mss_1073326",
-          "source": "mss",
-          "title": "2027년 제조기반기업 공정자동화 구축 지원사업 수정 공고",
-          "url": "https://www.mss.go.kr/site/smba/ex/bbs/View.do?cbIdx=310&bcIdx=1073326",
-          "date": "2027-01-21",
-          "org": "제조혁신과",
-          "region": "전국",
-          "category": "사업화",
-          "isTarget": false,
-          "detail": {
-            "period": "2026-12-11 ~ 2027-01-21",
-            "eligibility": "",
-            "content": "<br />\n2027년 제조기반기업 공정자동화 구축 지원사업 수정 공고를 붙임과 같이 게시합니다.",
-            "amount": ""
-          }
-        },
         {
           "id": "mss_1071324",
           "source": "mss",
@@ -72,23 +38,6 @@
       "count": 50,
       "targetCount": 27,
       "items": [
-        {
-          "id": "kstartup_179999",
-          "source": "kstartup",
-          "title": "2027년 글로벌스타트업페스티벌(컴업) 주관기관 모집 공고",
-          "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179999",
-          "date": "2027-01-07",
-          "org": "중소벤처기업부",
-          "region": "전국",
-          "category": "글로벌",
-          "isTarget": true,
-          "detail": {
-            "period": "2026.12.21(월) 09:00 ~ 2027.01.07(목) 16:00 까지",
-            "eligibility": "",
-            "content": "정부보조금 10억원 내외 * 사업설명회 : 2026. 12. 17.(목), 14:00 / 글로벌스타트업센터(서울특별시 강남구 역삼로 165 1층)** 상세내용 공고문 참고",
-            "amount": ""
-          }
-        },
         {
           "id": "kstartup_179953",
           "source": "kstartup",
