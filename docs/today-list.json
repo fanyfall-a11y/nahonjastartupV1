@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "total": 3,
   "targetCount": 2,
   "sources": {
@@ -36,7 +36,7 @@
       "icon": "🚀",
       "color": "#e8360e",
       "count": 50,
-      "targetCount": 27,
+      "targetCount": 24,
       "items": [
         {
           "id": "kstartup_179953",
@@ -77,85 +77,68 @@
   },
   "todayDeadline": [
     {
-      "id": "kstartup_179986",
+      "id": "kstartup_179972",
       "source": "kstartup",
-      "title": "2026년 스타트업 전문 분야 컨설팅 WEEK 참여자 모집",
-      "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179986",
-      "date": "2026-12-16",
-      "org": "광진경제허브센터",
-      "region": "전국",
-      "category": "컨설팅/멘토링",
-      "isTarget": true,
-      "detail": {
-        "period": "2026.12.10(목) 18:00 ~ 2026.12.16(수) 18:00 까지",
-        "eligibility": "",
-        "content": "",
-        "amount": ""
-      }
-    },
-    {
-      "id": "kstartup_179974",
-      "source": "kstartup",
-      "title": "2026 GIPA 스마트테크 사업 성과공유회 개최",
-      "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179974",
-      "date": "2026-12-16",
-      "org": "고양산업진흥원",
-      "region": "전국",
-      "category": "사업화",
-      "isTarget": false,
-      "detail": {
-        "period": "2026.12.09(수) 09:00 ~ 2026.12.16(수) 14:00 까지",
-        "eligibility": "",
-        "content": "기념품 및 케이터링 제공 여행용 파우치, 양우산, 접의식 의자, 칫솔세트, 케이터링 제공",
-        "amount": ""
-      }
-    },
-    {
-      "id": "kstartup_179964",
-      "source": "kstartup",
-      "title": " 2026 극지 데이터 융합 스케일업' 최종 데모데이 참관객 모집 공고",
-      "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179964",
-      "date": "2026-12-16",
-      "org": "극지연구소",
-      "region": "전국",
-      "category": "사업화",
-      "isTarget": false,
-      "detail": {
-        "period": "2026.12.05(토) 09:00 ~ 2026.12.16(수) 23:59 까지",
-        "eligibility": "",
-        "content": "행사 주요 프로그램 • 특별강연: 이원영 박사 및 코코의 인사이트 특별강연• 최종 성과발표: 극지연구소와 협업한 스타트업 10개사의 실증(PoC) 성과 및 사업화 모델 발표• 기업 전시: 참여기업별 극지 데이터·기술 활용 서비스 및 실증 성과 소개• 참관객 모의펀딩: 가상 투자금을 활용한 스타트업 모의투자 및 우수기업 선정 참여• 네트워킹 및 이벤트: 스타트업·투자자·연구기관 관계자 간 교류 및 현장 경품 추첨",
-        "amount": ""
-      }
-    },
-    {
-      "id": "kstartup_179963",
-      "source": "kstartup",
-      "title": "2027년 창업 및 충북지역기업지원사업설명회",
-      "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179963",
-      "date": "2026-12-16",
-      "org": "충북대학교 글로벌(G)테크벤처센터",
-      "region": "충북",
-      "category": "사업화",
-      "isTarget": true,
-      "detail": {
-        "period": "2026.12.04(금) 09:00 ~ 2026.12.16(수) 18:00 까지",
-        "eligibility": "",
-        "content": "창업 및 기업지원사업 안내·상담 - 창업지원사업 및 기업지원사업 안내- 수출기업지원사업 안내- 지식재산 관련 기업지원사업 안내- 창업유관기관 사업상담(필요시)- 기술사업화 및 기술이전 상담회",
-        "amount": ""
-      }
-    },
-    {
-      "id": "kstartup_179961",
-      "source": "kstartup",
-      "title": "2026년 강북창업지원센터 12월 창업상담 프로그램 참가자 모집",
-      "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179961",
-      "date": "2026-12-16",
-      "org": "강북창업지원센터",
+      "title": "서대문청년창업센터 기업입주공간 2027년 상반기 입주기업 모집 공고",
+      "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179972",
+      "date": "2026-12-17",
+      "org": "서대문구청장",
       "region": "전국",
       "category": "시설제공",
       "isTarget": true,
       "detail": {
-        "period": "2026.12.04(금) 16:00 ~ 2026.12.16(수) 23:59 까지",
+        "period": "2026.12.11(금) 17:59 ~ 2026.12.17(목) 18:00 까지",
+        "eligibility": "",
+        "content": "입주지원 ○ (공간지원) 사무공간, 회의실, 교육장, 네트워킹 공간 등(대관시 비용 발생)○ (역량강화) 창업교육·컨설팅 지원 ○ (네트워킹) 입주기업, 청년창업기업․사회연대경제기업 조직, 네트워킹 지원○ (홍보지원) 우수사례 및 기업별 주요성과 대내외 홍보 지원○ (정보제공) 창업정책 및 지역경제, 지역사회 등 유용 정보 제공",
+        "amount": ""
+      }
+    },
+    {
+      "id": "kstartup_179960",
+      "source": "kstartup",
+      "title": "2026년 서울형 R&D 성과공유회 개최 안내",
+      "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179960",
+      "date": "2026-12-17",
+      "org": "서울경제진흥원",
+      "region": "서울",
+      "category": "사업화",
+      "isTarget": false,
+      "detail": {
+        "period": "2026.12.04(금) 17:00 ~ 2026.12.17(목) 13:00 까지",
+        "eligibility": "",
+        "content": "○ 프로그램 안내 - 최신 혁신기술 트렌드 및 R&D 전략 인사이트 강연 - 일상을 바꾸는 약자기술 우수기업 시연회 - 서울테크밋업 분과별 활동 공유 및 네트워킹 - 유관기관 연계 분야별 1:1 기업 맞춤형 상담",
+        "amount": ""
+      }
+    },
+    {
+      "id": "kstartup_179959",
+      "source": "kstartup",
+      "title": "[도봉구청년창업센터] 2027년 신규 입주기업 모집",
+      "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179959",
+      "date": "2026-12-17",
+      "org": "도봉구 청년창업센터장",
+      "region": "전국",
+      "category": "시설제공",
+      "isTarget": true,
+      "detail": {
+        "period": "2026.12.04(금) 00:00 ~ 2026.12.17(목) 16:00 까지",
+        "eligibility": "",
+        "content": "지원내용 - 사무공간, 사무집기 (책상, 의자, 서랍장) - 사업화 직접 지원 및 성장 지원 프로그램 - 투자 연계 및 글로벌 진출 지원 등",
+        "amount": ""
+      }
+    },
+    {
+      "id": "kstartup_179888",
+      "source": "kstartup",
+      "title": "2026 AI 솔루션 세미나 - AI 트랜스포메이션 전략",
+      "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179888",
+      "date": "2026-12-17",
+      "org": "서울창업허브 창동",
+      "region": "서울",
+      "category": "사업화",
+      "isTarget": false,
+      "detail": {
+        "period": "2026.11.25(수) 09:00 ~ 2026.12.17(목) 17:00 까지",
         "eligibility": "",
         "content": "",
         "amount": ""

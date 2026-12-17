@@ -1,0 +1,148 @@
+{
+  "date": "2026-12-17",
+  "total": 3,
+  "targetCount": 2,
+  "sources": {
+    "mss": {
+      "id": "mss",
+      "name": "중소벤처기업부",
+      "icon": "🏛️",
+      "color": "#1a4fa0",
+      "count": 100,
+      "targetCount": 22,
+      "items": [
+        {
+          "id": "mss_1071324",
+          "source": "mss",
+          "title": "2026년 제4차 중소벤처기업부 혁신제품 지정기간 연장(1차) 공고",
+          "url": "https://www.mss.go.kr/site/smba/ex/bbs/View.do?cbIdx=310&bcIdx=1071324",
+          "date": "2026-10-28",
+          "org": "기술개발과",
+          "region": "전국",
+          "category": "사업화",
+          "isTarget": false,
+          "detail": {
+            "period": "2026-09-21 ~ 2026-10-28",
+            "eligibility": "",
+            "content": "중소벤처기업부 공고 제2026-566호<br />\n&nbsp;<br />\n2026년도 제4차 중소벤처기업부 혁신제품 지정기간 연장(1차) 공고<br />\n&nbsp;<br />\n「2026년도 제4차 중소벤처기업부 혁신제품 지정기간 연장(1차)」을 위해 아래와 같이 공고하오니, 1차연장 자격요건에 해당하는 중소기업은 안내에 따라 신청하여 주시기 바랍니다.<br />\n<br />\n&nbsp;○ (대상) 중소벤처기업부 지정 혁신제품 보유기업으로서, <u>기본 지정기간</u><u>(3</u><u>년</u><u>)</u><u>의 만료가 도래",
+            "amount": ""
+          }
+        }
+      ]
+    },
+    "kstartup": {
+      "id": "kstartup",
+      "name": "K-Startup",
+      "icon": "🚀",
+      "color": "#e8360e",
+      "count": 50,
+      "targetCount": 24,
+      "items": [
+        {
+          "id": "kstartup_179953",
+          "source": "kstartup",
+          "title": "2027년도 초격차 스타트업 프로젝트 기술 사업화 주관기관 모집 공고",
+          "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179953",
+          "date": "2026-12-23",
+          "org": "중소벤처기업부 장관",
+          "region": "전국",
+          "category": "사업화",
+          "isTarget": true,
+          "detail": {
+            "period": "초격차 스타트업 기술 완성·고도화를 통해 글로벌 진출과 국내·외 스케일업 지원을 위한「초격차 스타트업 프로젝트」주관기관을 다음과 같이 모집 공고합니다.",
+            "eligibility": "기술사업화 : 연구소, 공공기관, 대학 등 창업기업 기술사업화를 지원할 수 있는 내·외부 전문기관(조직, 인프라, R&D 등)",
+            "content": "",
+            "amount": ""
+          }
+        },
+        {
+          "id": "kstartup_179941",
+          "source": "kstartup",
+          "title": "2027년 창업중심대학 신규 주관기관 모집공고",
+          "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179941",
+          "date": "2026-12-23",
+          "org": "중소벤처기업부",
+          "region": "전국",
+          "category": "사업화",
+          "isTarget": true,
+          "detail": {
+            "period": "대학·청년·지역 창업 활성화를 위해 우수한 창업지원 역량을 보유한 창업중심대학 신규 주관기관을 다음과 같이 모집합니다.",
+            "eligibility": "모집공고문에 따른 신청자격 및 요건을 충족하는 대학\r\n * 자세한 사항은 모집공고문 참조",
+            "content": "",
+            "amount": ""
+          }
+        }
+      ]
+    }
+  },
+  "todayDeadline": [
+    {
+      "id": "kstartup_179972",
+      "source": "kstartup",
+      "title": "서대문청년창업센터 기업입주공간 2027년 상반기 입주기업 모집 공고",
+      "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179972",
+      "date": "2026-12-17",
+      "org": "서대문구청장",
+      "region": "전국",
+      "category": "시설제공",
+      "isTarget": true,
+      "detail": {
+        "period": "2026.12.11(금) 17:59 ~ 2026.12.17(목) 18:00 까지",
+        "eligibility": "",
+        "content": "입주지원 ○ (공간지원) 사무공간, 회의실, 교육장, 네트워킹 공간 등(대관시 비용 발생)○ (역량강화) 창업교육·컨설팅 지원 ○ (네트워킹) 입주기업, 청년창업기업․사회연대경제기업 조직, 네트워킹 지원○ (홍보지원) 우수사례 및 기업별 주요성과 대내외 홍보 지원○ (정보제공) 창업정책 및 지역경제, 지역사회 등 유용 정보 제공",
+        "amount": ""
+      }
+    },
+    {
+      "id": "kstartup_179960",
+      "source": "kstartup",
+      "title": "2026년 서울형 R&D 성과공유회 개최 안내",
+      "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179960",
+      "date": "2026-12-17",
+      "org": "서울경제진흥원",
+      "region": "서울",
+      "category": "사업화",
+      "isTarget": false,
+      "detail": {
+        "period": "2026.12.04(금) 17:00 ~ 2026.12.17(목) 13:00 까지",
+        "eligibility": "",
+        "content": "○ 프로그램 안내 - 최신 혁신기술 트렌드 및 R&D 전략 인사이트 강연 - 일상을 바꾸는 약자기술 우수기업 시연회 - 서울테크밋업 분과별 활동 공유 및 네트워킹 - 유관기관 연계 분야별 1:1 기업 맞춤형 상담",
+        "amount": ""
+      }
+    },
+    {
+      "id": "kstartup_179959",
+      "source": "kstartup",
+      "title": "[도봉구청년창업센터] 2027년 신규 입주기업 모집",
+      "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179959",
+      "date": "2026-12-17",
+      "org": "도봉구 청년창업센터장",
+      "region": "전국",
+      "category": "시설제공",
+      "isTarget": true,
+      "detail": {
+        "period": "2026.12.04(금) 00:00 ~ 2026.12.17(목) 16:00 까지",
+        "eligibility": "",
+        "content": "지원내용 - 사무공간, 사무집기 (책상, 의자, 서랍장) - 사업화 직접 지원 및 성장 지원 프로그램 - 투자 연계 및 글로벌 진출 지원 등",
+        "amount": ""
+      }
+    },
+    {
+      "id": "kstartup_179888",
+      "source": "kstartup",
+      "title": "2026 AI 솔루션 세미나 - AI 트랜스포메이션 전략",
+      "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179888",
+      "date": "2026-12-17",
+      "org": "서울창업허브 창동",
+      "region": "서울",
+      "category": "사업화",
+      "isTarget": false,
+      "detail": {
+        "period": "2026.11.25(수) 09:00 ~ 2026.12.17(목) 17:00 까지",
+        "eligibility": "",
+        "content": "",
+        "amount": ""
+      }
+    }
+  ]
+}
