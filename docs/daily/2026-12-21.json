@@ -1,0 +1,216 @@
+{
+  "date": "2026-12-21",
+  "total": 4,
+  "targetCount": 3,
+  "sources": {
+    "mss": {
+      "id": "mss",
+      "name": "중소벤처기업부",
+      "icon": "🏛️",
+      "color": "#1a4fa0",
+      "count": 100,
+      "targetCount": 24,
+      "items": [
+        {
+          "id": "mss_1071324",
+          "source": "mss",
+          "title": "2026년 제4차 중소벤처기업부 혁신제품 지정기간 연장(1차) 공고",
+          "url": "https://www.mss.go.kr/site/smba/ex/bbs/View.do?cbIdx=310&bcIdx=1071324",
+          "date": "2026-10-28",
+          "org": "기술개발과",
+          "region": "전국",
+          "category": "사업화",
+          "isTarget": false,
+          "detail": {
+            "period": "2026-09-21 ~ 2026-10-28",
+            "eligibility": "",
+            "content": "중소벤처기업부 공고 제2026-566호<br />\n&nbsp;<br />\n2026년도 제4차 중소벤처기업부 혁신제품 지정기간 연장(1차) 공고<br />\n&nbsp;<br />\n「2026년도 제4차 중소벤처기업부 혁신제품 지정기간 연장(1차)」을 위해 아래와 같이 공고하오니, 1차연장 자격요건에 해당하는 중소기업은 안내에 따라 신청하여 주시기 바랍니다.<br />\n<br />\n&nbsp;○ (대상) 중소벤처기업부 지정 혁신제품 보유기업으로서, <u>기본 지정기간</u><u>(3</u><u>년</u><u>)</u><u>의 만료가 도래",
+            "amount": ""
+          }
+        }
+      ]
+    },
+    "kstartup": {
+      "id": "kstartup",
+      "name": "K-Startup",
+      "icon": "🚀",
+      "color": "#e8360e",
+      "count": 50,
+      "targetCount": 36,
+      "items": [
+        {
+          "id": "kstartup_180006",
+          "source": "kstartup",
+          "title": "2027년 「모두의 창업 프로젝트」 멘토기관 모집 공고",
+          "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180006",
+          "date": "2027-01-14",
+          "org": "중소벤처기업부",
+          "region": "전국",
+          "category": "사업화",
+          "isTarget": true,
+          "detail": {
+            "period": "창의적인 아이디어를 보유한 도전자들의 지원·보육을 위해 우수한 창업지원 역량을 갖춘 모두의 창업 프로젝트「일반/기술 트랙, 로컬트랙」 멘토기관을 다음과 같이 모집 공고합니다.",
+            "eligibility": "창업기업 지원역량*을 보유한 공공기관, 대학·연구기관, 민간기관(협·단체, 투자 전문기관 포함) 등 모든 유형의 기관\r\n\r\n  * 일반·기술 및 로컬트랙 지원분야별 (예비)창업자 보육, 프로그램 운영 경험, 자격요건을 갖춘 책임 멘토 Pool 등 자체·협력 인프라 보유",
+            "content": "",
+            "amount": ""
+          }
+        },
+        {
+          "id": "kstartup_179953",
+          "source": "kstartup",
+          "title": "2027년도 초격차 스타트업 프로젝트 기술 사업화 주관기관 모집 공고",
+          "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179953",
+          "date": "2026-12-23",
+          "org": "중소벤처기업부 장관",
+          "region": "전국",
+          "category": "사업화",
+          "isTarget": true,
+          "detail": {
+            "period": "초격차 스타트업 기술 완성·고도화를 통해 글로벌 진출과 국내·외 스케일업 지원을 위한「초격차 스타트업 프로젝트」주관기관을 다음과 같이 모집 공고합니다.",
+            "eligibility": "기술사업화 : 연구소, 공공기관, 대학 등 창업기업 기술사업화를 지원할 수 있는 내·외부 전문기관(조직, 인프라, R&D 등)",
+            "content": "",
+            "amount": ""
+          }
+        },
+        {
+          "id": "kstartup_179941",
+          "source": "kstartup",
+          "title": "2027년 창업중심대학 신규 주관기관 모집공고",
+          "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179941",
+          "date": "2026-12-23",
+          "org": "중소벤처기업부",
+          "region": "전국",
+          "category": "사업화",
+          "isTarget": true,
+          "detail": {
+            "period": "대학·청년·지역 창업 활성화를 위해 우수한 창업지원 역량을 보유한 창업중심대학 신규 주관기관을 다음과 같이 모집합니다.",
+            "eligibility": "모집공고문에 따른 신청자격 및 요건을 충족하는 대학\r\n * 자세한 사항은 모집공고문 참조",
+            "content": "",
+            "amount": ""
+          }
+        }
+      ]
+    }
+  },
+  "todayDeadline": [
+    {
+      "id": "kstartup_179988",
+      "source": "kstartup",
+      "title": "2026년 서울창업허브 창동 성과공유회",
+      "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179988",
+      "date": "2026-12-21",
+      "org": "서울창업허브 창동",
+      "region": "서울",
+      "category": "사업화",
+      "isTarget": true,
+      "detail": {
+        "period": "2026.12.10(목) 09:00 ~ 2026.12.21(월) 17:00 까지",
+        "eligibility": "",
+        "content": "참여혜택 - 유관기관 관계자들과의 네트워킹 기회 제공- 참여기업 대상 소정의 기념품 제공",
+        "amount": ""
+      }
+    },
+    {
+      "id": "kstartup_179987",
+      "source": "kstartup",
+      "title": "투자·금융·경제 분야 전문가와 함께하는 서리풀 창업 모자이크 토크콘서트",
+      "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179987",
+      "date": "2026-12-21",
+      "org": "서초창업스테이션",
+      "region": "전국",
+      "category": "자금지원",
+      "isTarget": true,
+      "detail": {
+        "period": "2026.12.11(금) 00:00 ~ 2026.12.21(월) 23:59 까지",
+        "eligibility": "",
+        "content": "지원내용 ◦ 각 분야 전문가의 강연◦ 전문가 3인과 함께하는 토크콘서트◦ 자율 네트워킹",
+        "amount": ""
+      }
+    },
+    {
+      "id": "kstartup_179978",
+      "source": "kstartup",
+      "title": "2026 '글로컬 미래도시 혁신 프로그램' 스타트업 역량 강화 1:1 전문가 멘토링",
+      "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179978",
+      "date": "2026-12-21",
+      "org": "서울창업허브 창동",
+      "region": "서울",
+      "category": "컨설팅/멘토링",
+      "isTarget": true,
+      "detail": {
+        "period": "2026.12.09(수) 09:00 ~ 2026.12.18(금) 13:00 까지",
+        "eligibility": "",
+        "content": "",
+        "amount": ""
+      }
+    },
+    {
+      "id": "kstartup_179971",
+      "source": "kstartup",
+      "title": "[숭실대학교 캠퍼스타운] 프로그래밍 머슬캠프: 인공지능과 데이터 활용과정 참여자 모집",
+      "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179971",
+      "date": "2026-12-21",
+      "org": "숭실대학교 캠퍼스타운사업단",
+      "region": "전국",
+      "category": "창업교육",
+      "isTarget": false,
+      "detail": {
+        "period": "2026.12.08(화) 14:00 ~ 2026.12.21(월) 18:00 까지",
+        "eligibility": "",
+        "content": "",
+        "amount": ""
+      }
+    },
+    {
+      "id": "kstartup_179965",
+      "source": "kstartup",
+      "title": "2026 서울그린바이오허브(구.서울먹거리창업센터) 19차 입주기업 신규 모집",
+      "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179965",
+      "date": "2026-12-21",
+      "org": "서울그린바이오허브 센터장",
+      "region": "서울",
+      "category": "시설제공",
+      "isTarget": true,
+      "detail": {
+        "period": "2026.12.07(월) 09:00 ~ 2026.12.21(월) 14:00 까지",
+        "eligibility": "",
+        "content": "지원 내용 ○ 입주공간 : 공용 사무공간 (주소: 서울시 강동구 천호대로 1139 강동그린타워 8, 9층)○ 부대시설 : 오픈키친, 회의실, 코워킹 공간, 식품 R&D Lab 등○ 보육 프로그램 : 분야별 전문가 멘토링, 판로개척(라이브커머스, 전시회 참가), 투자유치(스케일업 프로그램) 등",
+        "amount": ""
+      }
+    },
+    {
+      "id": "kstartup_179939",
+      "source": "kstartup",
+      "title": "인천스타트업파크 부스트 스타트업 MWC 2027 참가기업 모집공고",
+      "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179939",
+      "date": "2026-12-21",
+      "org": "(재)인천테크노파크",
+      "region": "인천",
+      "category": "사업화",
+      "isTarget": true,
+      "detail": {
+        "period": "2026.12.01(화) 09:00 ~ 2026.12.21(월) 16:00 까지",
+        "eligibility": "",
+        "content": "MWC 2027 한국관 참가 지원 ○ MWC 2027 / 4YFN 한국무역협회 한국관 전시(개별 부스) 제공○ 행사참가경비(항공/숙박/홍보물 등) 500만원 이내 지원○ 전시참가 사전교육 및 기업별 맞춤형 컨설팅 제공(IR 피칭 클리닉 등)○ 현장 네트워킹 & 비지니스 미팅 및 참가 스타트업 4YFN 공식 무대 피칭",
+        "amount": ""
+      }
+    },
+    {
+      "id": "kstartup_179896",
+      "source": "kstartup",
+      "title": "2027년 양천공공오(공공형 공유오피스) 입주기업 모집 공고",
+      "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179896",
+      "date": "2026-12-21",
+      "org": "서울특별시 양천구청",
+      "region": "서울",
+      "category": "시설제공",
+      "isTarget": false,
+      "detail": {
+        "period": "2026.11.26(목) 09:00 ~ 2026.12.11(금) 18:00 까지",
+        "eligibility": "",
+        "content": "독립된 입주공간 및 편의시설 제공[유료]",
+        "amount": ""
+      }
+    }
+  ]
+}
