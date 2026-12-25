@@ -1,25 +1,299 @@
 {
-  "date": "2026-12-24",
-  "total": 0,
-  "targetCount": 0,
+  "date": "2026-12-25",
+  "total": 16,
+  "targetCount": 12,
   "sources": {
     "mss": {
       "id": "mss",
       "name": "중소벤처기업부",
       "icon": "🏛️",
       "color": "#1a4fa0",
-      "count": 0,
-      "targetCount": 0,
-      "items": []
+      "count": 100,
+      "targetCount": 29,
+      "items": [
+        {
+          "id": "mss_1073588",
+          "source": "mss",
+          "title": "2027년 모두의 창업 프로젝트 멘토기관 모집 수정공고",
+          "url": "https://www.mss.go.kr/site/smba/ex/bbs/View.do?cbIdx=310&bcIdx=1073588",
+          "date": "",
+          "org": "청년정책과",
+          "region": "전국",
+          "category": "사업화",
+          "isTarget": true,
+          "detail": {
+            "period": "",
+            "eligibility": "",
+            "content": "2027년 모두의 창업 프로젝트 멘토기관 모집을 붙임과 같이 수정공고합니다.",
+            "amount": ""
+          }
+        },
+        {
+          "id": "mss_1073564",
+          "source": "mss",
+          "title": "2027년 스마트공장 구축지원사업 모집 수정 공고",
+          "url": "https://www.mss.go.kr/site/smba/ex/bbs/View.do?cbIdx=310&bcIdx=1073564",
+          "date": "",
+          "org": "제조혁신과",
+          "region": "전국",
+          "category": "사업화",
+          "isTarget": false,
+          "detail": {
+            "period": "",
+            "eligibility": "",
+            "content": "2027년 스마트공장 구축지원사업 모집공고를 수정 게시합니다.<br />\n<br />\n&lt;당초 공고(제2026-637호, &#39;26.11.23일) 대비 수정사항&gt;<br />\n&nbsp;- (3p) 정부일반형 지원한도 합산기준 명확화<br />\n&nbsp;- (9P) K-푸드,뷰티 얼라이언스 공급기업 Pool 등록기준 명확화<br />\n&nbsp;- (24p) 전문기업 가점 대상 명확화<br />\n<br />\n&nbsp;* 수정공고에서 추가된 내용은 빨간색 글씨로 표시<br />\n&nbsp;* 별첨파일은 수정사항 없음(기",
+            "amount": ""
+          }
+        },
+        {
+          "id": "mss_1073557",
+          "source": "mss",
+          "title": "2027년 중소벤처기업부 및 산업통상부 기술개발 지원사업 통합공고",
+          "url": "https://www.mss.go.kr/site/smba/ex/bbs/View.do?cbIdx=310&bcIdx=1073557",
+          "date": "",
+          "org": "기술개발과",
+          "region": "전국",
+          "category": "사업화",
+          "isTarget": false,
+          "detail": {
+            "period": "",
+            "eligibility": "",
+            "content": "중소벤처기업부 공고 제2026-681호\n<h3><strong>2027년 중소기업 기술개발 지원사업 통합공고</strong></h3>\n<br />\n중소기업의 신기술․신제품 개발 및 공정혁신 등 기술경쟁력 향상을 위해 중소벤처기업부에서 추진하고 있는 『2027년 중소기업 기술개발 지원사업』 시행계획을 다음과 같이 공고합니다.<br />\n<br />\n<br />\n2026년 12월 23일<br />\n<br />\n중소벤처기업부장관<br />\n<br />\n<br />\n&nbsp;\n<hr /><br />\n산업통상부 공고 제 2026&ndash;",
+            "amount": ""
+          }
+        },
+        {
+          "id": "mss_1073556",
+          "source": "mss",
+          "title": "2027년 중앙부처 및 지방정부 창업지원사업 통합공고",
+          "url": "https://www.mss.go.kr/site/smba/ex/bbs/View.do?cbIdx=310&bcIdx=1073556",
+          "date": "",
+          "org": "창업정책과",
+          "region": "전국",
+          "category": "사업화",
+          "isTarget": true,
+          "detail": {
+            "period": "",
+            "eligibility": "",
+            "content": "<br />\n2027년도 중앙부처 및 지방정부 창업지원사업 통합공고를 붙임과 같이 게시합니다.",
+            "amount": ""
+          }
+        },
+        {
+          "id": "mss_1073534",
+          "source": "mss",
+          "title": "2027년도 중소기업 정책자금 융자계획 공고",
+          "url": "https://www.mss.go.kr/site/smba/ex/bbs/View.do?cbIdx=310&bcIdx=1073534",
+          "date": "",
+          "org": "기업금융과",
+          "region": "전국",
+          "category": "자금지원",
+          "isTarget": true,
+          "detail": {
+            "period": "",
+            "eligibility": "",
+            "content": "「중소기업진흥에 관한 법률」 제66조 및 제67조에 따른 &quot;2027년도 중소기업 정책자금 융자계획&quot;을 다음과 같이 공고합니다.<br />\n<br />\n2026년 12월 22일<br />\n중소벤처기업부장관<br />\n중소벤처기업진흥공단이사장",
+            "amount": ""
+          }
+        },
+        {
+          "id": "mss_1071324",
+          "source": "mss",
+          "title": "2026년 제4차 중소벤처기업부 혁신제품 지정기간 연장(1차) 공고",
+          "url": "https://www.mss.go.kr/site/smba/ex/bbs/View.do?cbIdx=310&bcIdx=1071324",
+          "date": "2026-10-28",
+          "org": "기술개발과",
+          "region": "전국",
+          "category": "사업화",
+          "isTarget": false,
+          "detail": {
+            "period": "2026-09-21 ~ 2026-10-28",
+            "eligibility": "",
+            "content": "중소벤처기업부 공고 제2026-566호<br />\n&nbsp;<br />\n2026년도 제4차 중소벤처기업부 혁신제품 지정기간 연장(1차) 공고<br />\n&nbsp;<br />\n「2026년도 제4차 중소벤처기업부 혁신제품 지정기간 연장(1차)」을 위해 아래와 같이 공고하오니, 1차연장 자격요건에 해당하는 중소기업은 안내에 따라 신청하여 주시기 바랍니다.<br />\n<br />\n&nbsp;○ (대상) 중소벤처기업부 지정 혁신제품 보유기업으로서, <u>기본 지정기간</u><u>(3</u><u>년</u><u>)</u><u>의 만료가 도래",
+            "amount": ""
+          }
+        }
+      ]
     },
     "kstartup": {
       "id": "kstartup",
       "name": "K-Startup",
       "icon": "🚀",
       "color": "#e8360e",
-      "count": 0,
-      "targetCount": 0,
-      "items": []
+      "count": 50,
+      "targetCount": 35,
+      "items": [
+        {
+          "id": "kstartup_180030",
+          "source": "kstartup",
+          "title": "2027년 「모두의 창업 프로젝트」 멘토기관 모집 수정공고",
+          "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180030",
+          "date": "2027-01-14",
+          "org": "중소벤처기업부",
+          "region": "전국",
+          "category": "사업화",
+          "isTarget": true,
+          "detail": {
+            "period": "창의적인 아이디어를 보유한 도전자들의 지원·보육을 위해 우수한 창업지원 역량을 갖춘 모두의 창업 프로젝트「일반/기술 트랙, 로컬트랙」 멘토기관을 다음과 같이 모집 공고합니다.",
+            "eligibility": "창업기업 지원역량*을 보유한 공공기관, 대학·연구기관, 민간기관(협·단체, 투자 전문기관 포함) 등 모든 유형의 기관\r\n* 일반·기술 및 로컬트랙 지원분야별 (예비)창업자 보육, 프로그램 운영 경험, 자격요건을 갖춘 책임 멘토 Pool 등 자체·협력 인프라 보유",
+            "content": "",
+            "amount": ""
+          }
+        },
+        {
+          "id": "kstartup_180027",
+          "source": "kstartup",
+          "title": "「제1회 한-요르단 기술융합포럼(UJTCF 2027)」한국 스타트업 참가 공모",
+          "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180027",
+          "date": "2026-12-30",
+          "org": "한국생산성본부",
+          "region": "전국",
+          "category": "사업화",
+          "isTarget": true,
+          "detail": {
+            "period": "2026.12.24(목) 00:00 ~ 2026.12.30(수) 18:00 까지",
+            "eligibility": "",
+            "content": "지원 내용 1. 항공: 인천 ↔ 암만 왕복 이코노미 항공권(1인)2. 숙박: 출장 기간 중 암만 숙박(1인) 3. 사업 소개: 포럼 트랙별 분임토의에서 기업 소개(피칭) 기회 제공4. 네트워킹: 요르단 기업, 요르단대학교 교수진, 유관기관 등과의 네트워킹 및 상담 주선5. 현지 진출 현황 안내: KOTRA 등 유관기관과 연계한 요르단 시장·진출 현황 안내6. KJTIET 산학공동과제(2027년 3월 공모)·UJ 창업지원기관(SVF) 연계 정보 제공 및 KOICA·KPC 채널 홍보• 본인 부담: 식비, 현지 교통, 여행자보험 등 위 ",
+            "amount": ""
+          }
+        },
+        {
+          "id": "kstartup_180026",
+          "source": "kstartup",
+          "title": "2027년 상반기 신촌 청년푸드스토어 청년창업가 모집 공고",
+          "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180026",
+          "date": "2027-01-18",
+          "org": "서울특별시 서대문구청장",
+          "region": "서울",
+          "category": "사업화",
+          "isTarget": true,
+          "detail": {
+            "period": "2026.12.23(수) 10:00 ~ 2027.01.18(월) 17:00 까지",
+            "eligibility": "",
+            "content": "창업공간 임대 창업공간 임대 및 홍보마케팅 지원 등",
+            "amount": ""
+          }
+        },
+        {
+          "id": "kstartup_180025",
+          "source": "kstartup",
+          "title": "광주청년창업지원센터 입주스타트업(21기) 모집 공고",
+          "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180025",
+          "date": "2027-01-13",
+          "org": "(재)광주테크노파크",
+          "region": "광주",
+          "category": "시설제공",
+          "isTarget": true,
+          "detail": {
+            "period": "2026.12.24(목) 00:00 ~ 2027.01.13(수) 17:00 까지",
+            "eligibility": "",
+            "content": "보증금 및 임대료(무료) - 보증금 및 임대료(무료) : 입주계약 체결일~6개월('27.2.1.~'27.7.31.)- 단, 수도광열비는 입주자 부담",
+            "amount": ""
+          }
+        },
+        {
+          "id": "kstartup_180024",
+          "source": "kstartup",
+          "title": "[소담스퀘어 당산] 트렌드 코리아 2027 공동 저자 초청 소상공인 무료 온라인 특강",
+          "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180024",
+          "date": "2026-12-28",
+          "org": "(주)오픈놀",
+          "region": "전국",
+          "category": "사업화",
+          "isTarget": true,
+          "detail": {
+            "period": "2026.12.23(수) 15:00 ~ 2026.12.28(월) 18:00 까지",
+            "eligibility": "",
+            "content": "",
+            "amount": ""
+          }
+        },
+        {
+          "id": "kstartup_180023",
+          "source": "kstartup",
+          "title": "[테스티파이] 「2026 벤처브릿지 오픈이노베이션」 2회차 '아산의 기술에 더 큰 세상을 연결하다' 참가 기업 모집의 건",
+          "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180023",
+          "date": "2026-12-31",
+          "org": "알파브라더스",
+          "region": "전국",
+          "category": "사업화",
+          "isTarget": false,
+          "detail": {
+            "period": "2026.12.22(화) 00:00 ~ 2026.12.31(목) 00:00 까지",
+            "eligibility": "",
+            "content": "세부 지원 내용 * 맞춤형 심층 멘토링 : 기업별 업력 및 사업 분야에 따른 전문가 멘토링 지원 * 대·중견기업 리버스 피칭 : 참여 대·중견기업의 사업 방향 및 협업 수요 공유 * 오픈이노베이션 패널토크 : 실제 협업 사례를 기반으로 한 기술 실증(PoC) 및 사업 협력 노하우 공유 * 대·중견기업 1:1 밋업 : 분야별 대·중견기업과 오픈이노베이션 1:1 밋업 제공 * 네트워킹 : 우수기업 및 유관기관 관계자 등 전문가 네트워킹",
+            "amount": ""
+          }
+        },
+        {
+          "id": "kstartup_180021",
+          "source": "kstartup",
+          "title": "SK이노컨소시엄 중소기업 탄소감축 상생협력(탄생) 지원과제 참여 중소기업 모집",
+          "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180021",
+          "date": "2027-01-07",
+          "org": "대·중소기업·농어업협력재단 사무총장",
+          "region": "전국",
+          "category": "사업화",
+          "isTarget": true,
+          "detail": {
+            "period": "2026.12.22(화) 09:00 ~ 2027.01.07(목) 18:00 까지",
+            "eligibility": "",
+            "content": "1단계 사전진단 컨설팅 - 대상·기간: 15건, 약 2주- 지원규모: 아이템당 2.2백만 원(총 33백만 원)- 지원내용: 미발굴 감축 지점 진단 및 초기 과제 구체화, 국내 제도 적용 필요 자료·개발 범위 검토, 개발 난이도·본 컨설팅 범위·비용 제시, 주요 쟁점 및 신청서 보완 방향 안내, 약식 의견서로 후속 현장·선결과제 제시, 최종 평가를 위한 기업 보완 신청 지원 2단계 탄소감축 방법론 개발 컨설팅 - 대상·기간: 10건 이내, 약 20개월('27년 2월~'28년 9월)- 지원규모: 아이템당 최대 150백만 원(총 850백",
+            "amount": ""
+          }
+        },
+        {
+          "id": "kstartup_180018",
+          "source": "kstartup",
+          "title": "2027년 제조 창업 활성화 지원사업 주관기관 모집 공고",
+          "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180018",
+          "date": "2027-01-13",
+          "org": "중소벤처기업부",
+          "region": "전국",
+          "category": "사업화",
+          "isTarget": true,
+          "detail": {
+            "period": "제조 창업기업 발굴 및 육성을 위해 우수한 창업지원 역량을 갖춘 \r\n제조 창업 활성화 사업의 주관기관을 다음과 같이 모집 공고합니다.",
+            "eligibility": "공고문 참고(사업별 주관기관 모집 세부계획에 따름)",
+            "content": "",
+            "amount": ""
+          }
+        },
+        {
+          "id": "kstartup_180017",
+          "source": "kstartup",
+          "title": "[서울시립대학교 캠퍼스타운]  2027년「서울 임팩트 트랙 시스템」창업경진대회 및 캠퍼스타운 입주기업 모집",
+          "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180017",
+          "date": "2026-12-27",
+          "org": "서울시립대학교 창업지원단(캠퍼스타운)",
+          "region": "서울",
+          "category": "시설제공",
+          "isTarget": true,
+          "detail": {
+            "period": "2026.12.21(월) 00:00 ~ 2026.12.27(일) 23:59 까지",
+            "eligibility": "",
+            "content": "입주공간 - 단독 또는 공유 사무실 제공 창업지원 - 사업화 지원을 위한 창업지원금 프로그램 - 창업 교육·멘토링·투자연계, 창업박람회, 산학관 연계 판로개척 등 ※ 지원내용은 앵커사업 운영 규정 및 규모에 따라 변경될 수 있음",
+            "amount": ""
+          }
+        },
+        {
+          "id": "kstartup_180009",
+          "source": "kstartup",
+          "title": "2027년 중앙부처 및 지방정부 창업지원사업 통합공고",
+          "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180009",
+          "date": "2027-12-31",
+          "org": "중소벤처기업부장관",
+          "region": "전국",
+          "category": "사업화",
+          "isTarget": true,
+          "detail": {
+            "period": "｢중소기업창업 지원법｣ 제14조(창업정책정보의 수집 및 제공)에 따라 2027년 창업지원사업을 공고하오니, 창업기업 및 예비창업자의 적극적인 참여를 바랍니다.",
+            "eligibility": "각 지원사업 모집 공고문 참고",
+            "content": "",
+            "amount": ""
+          }
+        }
+      ]
     }
   },
   "todayDeadline": []
