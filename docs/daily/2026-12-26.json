@@ -1,0 +1,96 @@
+{
+  "date": "2026-12-26",
+  "total": 4,
+  "targetCount": 3,
+  "sources": {
+    "mss": {
+      "id": "mss",
+      "name": "중소벤처기업부",
+      "icon": "🏛️",
+      "color": "#1a4fa0",
+      "count": 100,
+      "targetCount": 29,
+      "items": [
+        {
+          "id": "mss_1071324",
+          "source": "mss",
+          "title": "2026년 제4차 중소벤처기업부 혁신제품 지정기간 연장(1차) 공고",
+          "url": "https://www.mss.go.kr/site/smba/ex/bbs/View.do?cbIdx=310&bcIdx=1071324",
+          "date": "2026-10-28",
+          "org": "기술개발과",
+          "region": "전국",
+          "category": "사업화",
+          "isTarget": false,
+          "detail": {
+            "period": "2026-09-21 ~ 2026-10-28",
+            "eligibility": "",
+            "content": "중소벤처기업부 공고 제2026-566호<br />\n&nbsp;<br />\n2026년도 제4차 중소벤처기업부 혁신제품 지정기간 연장(1차) 공고<br />\n&nbsp;<br />\n「2026년도 제4차 중소벤처기업부 혁신제품 지정기간 연장(1차)」을 위해 아래와 같이 공고하오니, 1차연장 자격요건에 해당하는 중소기업은 안내에 따라 신청하여 주시기 바랍니다.<br />\n<br />\n&nbsp;○ (대상) 중소벤처기업부 지정 혁신제품 보유기업으로서, <u>기본 지정기간</u><u>(3</u><u>년</u><u>)</u><u>의 만료가 도래",
+            "amount": ""
+          }
+        }
+      ]
+    },
+    "kstartup": {
+      "id": "kstartup",
+      "name": "K-Startup",
+      "icon": "🚀",
+      "color": "#e8360e",
+      "count": 50,
+      "targetCount": 35,
+      "items": [
+        {
+          "id": "kstartup_180030",
+          "source": "kstartup",
+          "title": "2027년 「모두의 창업 프로젝트」 멘토기관 모집 수정공고",
+          "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180030",
+          "date": "2027-01-14",
+          "org": "중소벤처기업부",
+          "region": "전국",
+          "category": "사업화",
+          "isTarget": true,
+          "detail": {
+            "period": "창의적인 아이디어를 보유한 도전자들의 지원·보육을 위해 우수한 창업지원 역량을 갖춘 모두의 창업 프로젝트「일반/기술 트랙, 로컬트랙」 멘토기관을 다음과 같이 모집 공고합니다.",
+            "eligibility": "창업기업 지원역량*을 보유한 공공기관, 대학·연구기관, 민간기관(협·단체, 투자 전문기관 포함) 등 모든 유형의 기관\r\n* 일반·기술 및 로컬트랙 지원분야별 (예비)창업자 보육, 프로그램 운영 경험, 자격요건을 갖춘 책임 멘토 Pool 등 자체·협력 인프라 보유",
+            "content": "",
+            "amount": ""
+          }
+        },
+        {
+          "id": "kstartup_180018",
+          "source": "kstartup",
+          "title": "2027년 제조 창업 활성화 지원사업 주관기관 모집 공고",
+          "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180018",
+          "date": "2027-01-13",
+          "org": "중소벤처기업부",
+          "region": "전국",
+          "category": "사업화",
+          "isTarget": true,
+          "detail": {
+            "period": "제조 창업기업 발굴 및 육성을 위해 우수한 창업지원 역량을 갖춘 \r\n제조 창업 활성화 사업의 주관기관을 다음과 같이 모집 공고합니다.",
+            "eligibility": "공고문 참고(사업별 주관기관 모집 세부계획에 따름)",
+            "content": "",
+            "amount": ""
+          }
+        },
+        {
+          "id": "kstartup_180009",
+          "source": "kstartup",
+          "title": "2027년 중앙부처 및 지방정부 창업지원사업 통합공고",
+          "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180009",
+          "date": "2027-12-31",
+          "org": "중소벤처기업부장관",
+          "region": "전국",
+          "category": "사업화",
+          "isTarget": true,
+          "detail": {
+            "period": "｢중소기업창업 지원법｣ 제14조(창업정책정보의 수집 및 제공)에 따라 2027년 창업지원사업을 공고하오니, 창업기업 및 예비창업자의 적극적인 참여를 바랍니다.",
+            "eligibility": "각 지원사업 모집 공고문 참고",
+            "content": "",
+            "amount": ""
+          }
+        }
+      ]
+    }
+  },
+  "todayDeadline": []
+}
