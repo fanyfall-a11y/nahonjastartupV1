@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "total": 4,
   "targetCount": 3,
   "sources": {
@@ -92,5 +92,40 @@
       ]
     }
   },
-  "todayDeadline": []
+  "todayDeadline": [
+    {
+      "id": "kstartup_180017",
+      "source": "kstartup",
+      "title": "[서울시립대학교 캠퍼스타운]  2027년「서울 임팩트 트랙 시스템」창업경진대회 및 캠퍼스타운 입주기업 모집",
+      "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180017",
+      "date": "2026-12-27",
+      "org": "서울시립대학교 창업지원단(캠퍼스타운)",
+      "region": "서울",
+      "category": "시설제공",
+      "isTarget": true,
+      "detail": {
+        "period": "2026.12.21(월) 00:00 ~ 2026.12.27(일) 23:59 까지",
+        "eligibility": "",
+        "content": "입주공간 - 단독 또는 공유 사무실 제공 창업지원 - 사업화 지원을 위한 창업지원금 프로그램 - 창업 교육·멘토링·투자연계, 창업박람회, 산학관 연계 판로개척 등 ※ 지원내용은 앵커사업 운영 규정 및 규모에 따라 변경될 수 있음",
+        "amount": ""
+      }
+    },
+    {
+      "id": "kstartup_179935",
+      "source": "kstartup",
+      "title": "2026 예비창업패키지 INU 창업준비 아카데미(2기) 교육생 모집공고",
+      "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179935",
+      "date": "2026-12-27",
+      "org": "국립대학법인 인천대학교",
+      "region": "인천",
+      "category": "창업교육",
+      "isTarget": true,
+      "detail": {
+        "period": "2026.12.08(화) 00:00 ~ 2026.12.27(일) 23:59 까지",
+        "eligibility": "",
+        "content": "",
+        "amount": ""
+      }
+    }
+  ]
 }
